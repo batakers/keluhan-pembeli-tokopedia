@@ -16,7 +16,7 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
 ## Minggu 1 — Kenali data
 
 - [x] Buat virtual env, `pip install -r requirements.txt`, `git init`, buat repo GitHub publik, commit pertama (Python 3.12)
-- [ ] Jalankan `python -m src.download`, `python -m src.data`, `python -m src.baseline`
+- [x] Jalankan `python -m src.download`, `python -m src.data`, `python -m src.baseline` (5.305 ulasan, macro F1 val baseline 0,342)
 - [ ] Baca `docs/SUMBER-DATA.md` sampai paham tiga jebakan: rating ≈ sentimen, sampel sengaja seimbang, duplikat
 - [ ] Notebook `notebooks/01_eksplorasi.ipynb`: panjang ulasan per sentimen, kata paling khas per sentimen, contoh ulasan bintang 3 (paling ambigu), bahasa gaul dan salah ketik yang sering muncul
 - [ ] Baca 100 ulasan negatif acak, lalu revisi `docs/TAKSONOMI-KELUHAN.md`

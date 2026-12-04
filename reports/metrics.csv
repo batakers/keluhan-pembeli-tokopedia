@@ -1,0 +1,2 @@
+task,model,split,n,accuracy,macro_f1,macro_f1_ci_low,macro_f1_ci_high
+sentiment,majority,val,530,0.5208,0.3424,0.324,0.3607
