@@ -26,9 +26,13 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
 
 ## Minggu 2 — Model sentimen
 
-- [ ] `tfidf_models()` di `src/baseline.py`: Logistic Regression, Linear SVM, Naive Bayes. Bandingkan fitur kata vs karakter n-gram di data val
-- [ ] Analisis kesalahan: baca 30 ulasan yang salah ditebak model terbaik. Ada pola? (sarkasme, negasi "tidak buruk", ulasan campuran)
+- [x] `tfidf_models()` di `src/baseline.py`: Logistic Regression, Linear SVM, Naive Bayes. Bandingkan fitur kata vs karakter n-gram di data val
+  - Terbaik: karakter n-gram + Logistic Regression + normalisasi kata gaul, macro F1 val 0,966 (0,951–0,981). Enam konfigurasi teratas tidak berbeda berarti (bootstrap berpasangan); hanya Naive Bayes yang jelas lebih buruk. Hasil: `reports/tfidf_comparison.csv`
+  - Catatan jujur: grid C Logistic Regression diperluas dari maks. 30 ke 300 setelah run pertama, karena C terpilih (lewat CV di train) berada di ujung grid
+- [x] Analisis kesalahan: baca 30 ulasan yang salah ditebak model terbaik. Ada pola? (sarkasme, negasi "tidak buruk", ulasan campuran)
+  - `notebooks/02_analisis_kesalahan.ipynb`. Di val hanya ada 18 kesalahan, jadi ditambah 12 dari prediksi out-of-fold di train. Pola utama: ulasan campuran di bintang 3–4 dan negasi. Sarkasme tidak ditemukan
 - [ ] IndoBERT di Kaggle/Colab (`src/train_indobert.py`, `requirements-gpu.txt`). Catat lama training dan waktu prediksi per ulasan di CPU
+  - Skrip siap dan lulus uji cepat (`--smoke`) di laptop. **Faiz menjalankan di Kaggle** (langkah di docstring skrip), lalu `python -m src.score_predictions reports/predictions_indobert_val.csv --model indobert`
 - [ ] Pilih model final memakai val, **baru** evaluasi sekali di test. Simpan semua angka ke `reports/metrics.csv`
 - [ ] Tulis perbandingannya, termasuk biaya (ukuran model, waktu prediksi), bukan hanya skor
 

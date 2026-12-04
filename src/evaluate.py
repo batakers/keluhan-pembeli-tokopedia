@@ -28,6 +28,32 @@ def bootstrap_macro_f1(y_true, y_pred, n_boot: int = 1000, seed: int = RANDOM_ST
     return float(low), float(high)
 
 
+def bootstrap_macro_f1_diff(
+    y_true, pred_a, pred_b, n_boot: int = 1000, seed: int = RANDOM_STATE
+) -> tuple[float, float, float]:
+    """Selisih macro F1 (a - b) dan selang kepercayaan 95%-nya, dengan bootstrap berpasangan.
+
+    Kedua model dinilai pada sampel bootstrap yang SAMA. Ini lebih tepat daripada melihat apakah
+    dua selang kepercayaan terpisah saling tumpang tindih. Kalau selangnya memuat 0, selisihnya
+    belum bisa dibedakan dari kebetulan.
+    """
+    y_true, pred_a, pred_b = map(np.asarray, (y_true, pred_a, pred_b))
+    rng = np.random.default_rng(seed)
+    n = len(y_true)
+    diffs = []
+    for _ in range(n_boot):
+        idx = rng.integers(0, n, n)
+        diffs.append(
+            f1_score(y_true[idx], pred_a[idx], average="macro", zero_division=0)
+            - f1_score(y_true[idx], pred_b[idx], average="macro", zero_division=0)
+        )
+    diff = f1_score(y_true, pred_a, average="macro", zero_division=0) - f1_score(
+        y_true, pred_b, average="macro", zero_division=0
+    )
+    low, high = np.percentile(diffs, [2.5, 97.5])
+    return float(diff), float(low), float(high)
+
+
 def evaluate(y_true, y_pred, model: str, split: str, task: str = "sentiment") -> dict:
     """Hitung metrik, cetak laporan per kelas, dan kembalikan satu baris ringkasan."""
     macro = f1_score(y_true, y_pred, average="macro", zero_division=0)

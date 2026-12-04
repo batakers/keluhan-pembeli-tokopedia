@@ -1,2 +1,10 @@
 task,model,split,n,accuracy,macro_f1,macro_f1_ci_low,macro_f1_ci_high
+sentiment,tfidf_char_logreg_slang,val,530,0.966,0.966,0.9508,0.981
+sentiment,tfidf_char_logreg_raw,val,530,0.9642,0.9641,0.9471,0.9791
+sentiment,tfidf_char_logreg,val,530,0.9623,0.9622,0.945,0.9773
+sentiment,tfidf_char_linear_svm,val,530,0.9604,0.9603,0.9415,0.9755
+sentiment,tfidf_word_logreg,val,530,0.9528,0.9527,0.9339,0.9698
+sentiment,tfidf_word_linear_svm,val,530,0.9509,0.9508,0.9316,0.9679
+sentiment,tfidf_word_naive_bayes,val,530,0.934,0.9337,0.9127,0.9526
+sentiment,tfidf_char_naive_bayes,val,530,0.917,0.9168,0.8932,0.9382
 sentiment,majority,val,530,0.5208,0.3424,0.324,0.3607

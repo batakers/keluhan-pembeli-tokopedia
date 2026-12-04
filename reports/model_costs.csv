@@ -1,0 +1,2 @@
+model,model_mb,fit_seconds,predict_ms_per_review,hardware
+tfidf_char_logreg_slang,0.69,0.69,0.53,laptop CPU

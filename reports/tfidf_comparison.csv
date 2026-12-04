@@ -1,0 +1,9 @@
+model,features,classifier,preprocessing,best_params,cv_macro_f1,cv_std,val_macro_f1,val_ci_low,val_ci_high,best_minus_this,diff_ci_low,diff_ci_high,clearly_worse
+tfidf_char_logreg_slang,char,logreg,slang,{'clf__C': 30},0.9492,0.0066,0.966,0.9508,0.981,0.0,0.0,0.0,False
+tfidf_char_logreg_raw,char,logreg,raw,{'clf__C': 10},0.9476,0.0049,0.9641,0.9471,0.9791,0.0019,-0.0095,0.0151,False
+tfidf_char_logreg,char,logreg,clean,{'clf__C': 30},0.9465,0.0038,0.9622,0.945,0.9773,0.0038,-0.0038,0.0132,False
+tfidf_char_linear_svm,char,linear_svm,clean,{'clf__C': 1},0.9476,0.007,0.9603,0.9415,0.9755,0.0057,-0.0038,0.017,False
+tfidf_word_logreg,word,logreg,clean,{'clf__C': 100},0.9539,0.0073,0.9527,0.9339,0.9698,0.0132,-0.0058,0.0325,False
+tfidf_word_linear_svm,word,linear_svm,clean,{'clf__C': 1},0.9538,0.0056,0.9508,0.9316,0.9679,0.0152,-0.0038,0.0341,False
+tfidf_word_naive_bayes,word,naive_bayes,clean,{'clf__alpha': 0.3},0.9441,0.0066,0.9337,0.9127,0.9526,0.0323,0.0132,0.052,True
+tfidf_char_naive_bayes,char,naive_bayes,clean,{'clf__alpha': 0.3},0.922,0.0066,0.9168,0.8932,0.9382,0.0491,0.0264,0.072,True
