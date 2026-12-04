@@ -1,0 +1,56 @@
+# Rencana Kerja — 4 Minggu
+
+Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagian tersulit adalah bisa menjelaskan setiap keputusannya. Di proyek ini, kecepatan bukan target. Satu item selesai berarti kodenya jalan **dan** Faiz bisa menjelaskan kenapa dikerjakan dengan cara itu.
+
+## Sudah disiapkan (5 Des 2026)
+
+- [x] Struktur folder, `README.md`, `CLAUDE.md`, `requirements.txt`
+- [x] `src/download.py`: unduh PRDECT-ID dari GitHub resmi + cek sha256
+- [x] `src/data.py`: rapikan kolom, validasi, buang 95 duplikat teks → 5.305 ulasan
+- [x] `src/split.py`: split per produk berstrata emosi → `data/splits/splits.csv` (train 3.714 / val 530 / test 1.061)
+- [x] `src/evaluate.py`: macro F1 + selang kepercayaan bootstrap + confusion matrix
+- [x] `src/baseline.py`: baseline kelas terbanyak (macro F1 val 0,342), sebagai contoh dan batas bawah
+- [x] `src/label_sample.py`: sampel 520 ulasan negatif (20 per kategori) untuk dilabel manual
+- [x] Pemeriksaan awal data: `docs/SUMBER-DATA.md`
+
+## Minggu 1 — Kenali data
+
+- [x] Buat virtual env, `pip install -r requirements.txt`, `git init`, buat repo GitHub publik, commit pertama (Python 3.12)
+- [ ] Jalankan `python -m src.download`, `python -m src.data`, `python -m src.baseline`
+- [ ] Baca `docs/SUMBER-DATA.md` sampai paham tiga jebakan: rating ≈ sentimen, sampel sengaja seimbang, duplikat
+- [ ] Notebook `notebooks/01_eksplorasi.ipynb`: panjang ulasan per sentimen, kata paling khas per sentimen, contoh ulasan bintang 3 (paling ambigu), bahasa gaul dan salah ketik yang sering muncul
+- [ ] Baca 100 ulasan negatif acak, lalu revisi `docs/TAKSONOMI-KELUHAN.md`
+
+**Selesai kalau:** Faiz bisa menjelaskan tanpa catatan kenapa split dibuat per produk dan kenapa rating tidak boleh jadi fitur.
+
+## Minggu 2 — Model sentimen
+
+- [ ] `tfidf_models()` di `src/baseline.py`: Logistic Regression, Linear SVM, Naive Bayes. Bandingkan fitur kata vs karakter n-gram di data val
+- [ ] Analisis kesalahan: baca 30 ulasan yang salah ditebak model terbaik. Ada pola? (sarkasme, negasi "tidak buruk", ulasan campuran)
+- [ ] IndoBERT di Kaggle/Colab (`src/train_indobert.py`, `requirements-gpu.txt`). Catat lama training dan waktu prediksi per ulasan di CPU
+- [ ] Pilih model final memakai val, **baru** evaluasi sekali di test. Simpan semua angka ke `reports/metrics.csv`
+- [ ] Tulis perbandingannya, termasuk biaya (ukuran model, waktu prediksi), bukan hanya skor
+
+**Selesai kalau:** ada tabel perbandingan model dengan selang kepercayaan, dan jelas apakah selisihnya berarti.
+
+## Minggu 3 — Jenis keluhan
+
+- [ ] Jalankan `python -m src.label_sample` → `data/labels/to_label.csv`
+- [ ] **Faiz melabel sendiri** 520 ulasan itu (Excel atau Google Sheets), dalam beberapa sesi
+- [ ] Cek konsistensi: label ulang 50 ulasan beberapa hari kemudian (lihat `docs/TAKSONOMI-KELUHAN.md`)
+- [ ] Bagi label: sekitar 70% untuk membangun tagger, 30% untuk menguji
+- [ ] Tagger A: aturan kata kunci. Tagger B: TF-IDF multi-label. Ukur precision dan recall per jenis keluhan di 30% data uji
+- [ ] Terapkan tagger terbaik ke semua ulasan negatif. Hitung porsi tiap jenis keluhan per kategori dengan `wilson_ci()`
+- [ ] Temuan dalam kalimat biasa: 3–5 poin, masing-masing dengan "artinya untuk penjual"
+
+**Selesai kalau:** ada tabel porsi keluhan per kategori lengkap dengan selang kepercayaan, dan angka ketepatan tagger.
+
+## Minggu 4 — Aplikasi dan publikasi
+
+- [ ] Aplikasi Streamlit (`app/streamlit_app.py`): halaman keluhan per kategori, coba ulasan, tentang model
+- [ ] Cek apakah model final muat di Streamlit Community Cloud. Kalau IndoBERT terlalu berat, aplikasi memakai model TF-IDF dan README menjelaskan alasannya
+- [ ] Deploy ke Streamlit Community Cloud dari repo GitHub
+- [ ] Tulis ulang `README.md`: masalah → data dan keterbatasannya → pendekatan → hasil → keterbatasan → tautan aplikasi. Tambah `README.en.md`
+- [ ] Tambahkan ke portofolio
+
+**Selesai kalau:** aplikasi bisa dibuka lewat tautan publik, dan README menjawab ketiga pertanyaan di bagian "Masalah".

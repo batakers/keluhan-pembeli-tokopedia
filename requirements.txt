@@ -1,0 +1,12 @@
+# Data dan model (laptop)
+pandas>=2.2
+numpy
+scikit-learn>=1.3
+joblib
+matplotlib
+
+# Aplikasi
+streamlit
+
+# Notebook
+jupyter

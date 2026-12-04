@@ -1,0 +1,31 @@
+# Rahasia
+.env
+.claude/settings.local.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: bisa diunduh ulang dengan python -m src.download
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# data/splits/ dan data/labels/ SENGAJA di-commit
+
+# Model (terlalu besar untuk Git)
+models/*
+!models/.gitkeep
+
+# Dokumen kerja agen AI
+docs/superpowers/
+.superpowers/
+
+# OS dan editor
+.DS_Store
+Thumbs.db
+.vscode/

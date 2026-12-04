@@ -1,0 +1,5 @@
+# Tambahan untuk fine-tuning IndoBERT di Kaggle Notebooks / Google Colab.
+# PyTorch biasanya sudah terpasang di sana; jangan install ulang kecuali diperlukan.
+transformers
+datasets
+accelerate
