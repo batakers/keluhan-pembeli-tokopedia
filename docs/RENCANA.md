@@ -18,8 +18,9 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
 - [x] Buat virtual env, `pip install -r requirements.txt`, `git init`, buat repo GitHub publik, commit pertama (Python 3.12)
 - [x] Jalankan `python -m src.download`, `python -m src.data`, `python -m src.baseline` (5.305 ulasan, macro F1 val baseline 0,342)
 - [ ] Baca `docs/SUMBER-DATA.md` sampai paham tiga jebakan: rating ≈ sentimen, sampel sengaja seimbang, duplikat
-- [ ] Notebook `notebooks/01_eksplorasi.ipynb`: panjang ulasan per sentimen, kata paling khas per sentimen, contoh ulasan bintang 3 (paling ambigu), bahasa gaul dan salah ketik yang sering muncul
-- [ ] Baca 100 ulasan negatif acak, lalu revisi `docs/TAKSONOMI-KELUHAN.md`
+- [x] Notebook `notebooks/01_eksplorasi.ipynb`: panjang ulasan per sentimen, kata paling khas per sentimen, contoh ulasan bintang 3 (paling ambigu), bahasa gaul dan salah ketik yang sering muncul. Temuan tambahan: emoji di data hilang menjadi "??" (dicatat di `docs/SUMBER-DATA.md`)
+- [x] Baca 100 ulasan negatif acak, lalu revisi `docs/TAKSONOMI-KELUHAN.md` (versi 2: tambah `wrong_item`, batas antar-jenis diperjelas)
+- [ ] Faiz membaca sendiri `data/interim/negative_sample_100.csv` (dibuat oleh notebook bagian 6) dan menyetujui atau mengubah taksonomi versi 2, **sebelum** melabel di Minggu 3
 
 **Selesai kalau:** Faiz bisa menjelaskan tanpa catatan kenapa split dibuat per produk dan kenapa rating tidak boleh jadi fitur.
 

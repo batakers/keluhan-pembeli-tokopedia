@@ -44,6 +44,14 @@ Akibatnya:
 
 Property (40 ulasan), Tour and Travel (80), dan Precious Metal (80) tidak punya ulasan negatif sama sekali. Ketiganya tidak ikut analisis keluhan, jadi analisis keluhan mencakup **26 kategori**, masing-masing sekitar 100–120 ulasan negatif.
 
+### Emoji hilang dan karakter rusak (ditemukan saat eksplorasi Minggu 1)
+
+Emoji asli tidak ada di data ini. Kerusakannya sudah terjadi di file sumber, bukan karena cara kita membaca file:
+- 82 ulasan (data bersih) memuat karakter pengganti `\ufffd`. Byte-nya (`EF BF BD`, 161 kali) ada di file asli. Dari konteksnya, karakter ini menggantikan emoji atau angka kecil "²" untuk pengulangan kata ("berhari²").
+- 751 ulasan memuat deretan "??". Di train, panjang deret tanda tanya hampir selalu genap (644 genap, 19 ganjil), cocok dengan satu emoji yang menjadi "??". Deret ini muncul di 22,8% ulasan positif train dan 7,3% ulasan negatif.
+
+Akibatnya: "??" adalah sinyal sentimen yang hanya ada di data ini. Di aplikasi, pengguna mengetik emoji asli. Saat membersihkan teks, perlakukan "??", `\ufffd`, dan emoji asli dengan cara yang sama (lihat `notebooks/01_eksplorasi.ipynb`).
+
 ## Setelah pembersihan dan pembagian (`src.data`, `src.split`)
 
 - Duplikat teks dibuang (yang pertama disimpan): sisa **5.305 ulasan** (negative 2.752, positive 2.553).

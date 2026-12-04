@@ -26,6 +26,7 @@ OUTPUT_FILE = DATA_LABELS / "to_label.csv"
 # Harus sama dengan kunci di docs/TAKSONOMI-KELUHAN.md. Perbarui keduanya bersamaan.
 ASPECTS = [
     "damaged",
+    "wrong_item",
     "not_as_described",
     "poor_quality",
     "incomplete",
