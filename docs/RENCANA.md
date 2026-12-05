@@ -47,22 +47,31 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
 
 ## Minggu 3 — Jenis keluhan
 
-- [ ] Jalankan `python -m src.label_sample` → `data/labels/to_label.csv`
-- [ ] **Faiz melabel sendiri** 520 ulasan itu (Excel atau Google Sheets), dalam beberapa sesi
-- [ ] Cek konsistensi: label ulang 50 ulasan beberapa hari kemudian (lihat `docs/TAKSONOMI-KELUHAN.md`)
-- [ ] Bagi label: sekitar 70% untuk membangun tagger, 30% untuk menguji
-- [ ] Tagger A: aturan kata kunci. Tagger B: TF-IDF multi-label. Ukur precision dan recall per jenis keluhan di 30% data uji
-- [ ] Terapkan tagger terbaik ke semua ulasan negatif. Hitung porsi tiap jenis keluhan per kategori dengan `wilson_ci()`
-- [ ] Temuan dalam kalimat biasa: 3–5 poin, masing-masing dengan "artinya untuk penjual"
+- [x] Jalankan `python -m src.label_sample` → `data/labels/to_label.csv`
+  - 520 ulasan dari 26 kategori. Kolom `tagger_split` (build/test per produk) dan `data/interim/check_sample.csv` (100 ulasan build untuk pelabel kedua) dibuat sekalian, sebelum melabel
+- [x] ~~**Faiz melabel sendiri** 520 ulasan itu (Excel atau Google Sheets), dalam beberapa sesi~~
+  - **Diubah (5 Des 2026):** atas keputusan Faiz, 520 label dibuat oleh AI (Devin) dengan taksonomi versi 2 tanpa revisi. Ditulis jujur di README dan `CLAUDE.md`
+- [x] Cek konsistensi: label ulang 50 ulasan beberapa hari kemudian (lihat `docs/TAKSONOMI-KELUHAN.md`)
+  - Diganti: pelabel AI kedua yang tidak melihat label pertama melabel 100 ulasan (`data/labels/check_labels.csv`). Set jenis keluhan sama persis di 89 dari 100 ulasan; kappa ≥ 0,85 kecuali `incomplete` 0,71 (`reports/label_agreement.csv`)
+- [x] Bagi label: sekitar 70% untuk membangun tagger, 30% untuk menguji
+  - Per produk: build 364, test 156
+- [x] Tagger A: aturan kata kunci. Tagger B: TF-IDF multi-label. Ukur precision dan recall per jenis keluhan di 30% data uji
+  - Micro-F1 test: kata kunci 0,533 (0,766 di build, jadi overfit), TF-IDF 0,682 → TF-IDF terpilih (aturan: micro-F1 tertinggi di test, ditulis sebelum dijalankan). `reports/tagger_eval.csv`
+- [x] Terapkan tagger terbaik ke semua ulasan negatif. Hitung porsi tiap jenis keluhan per kategori dengan `wilson_ci()`
+  - 2.752 ulasan negatif → `reports/complaint_shares.csv`. Tagger meremehkan porsi (0,69–1,00× label) dan membesar-besarkan "tidak terdeteksi" (`reports/tagger_prevalence.csv`)
+- [x] Temuan dalam kalimat biasa: 3–5 poin, masing-masing dengan "artinya untuk penjual"
+  - Lima temuan di README, bagian Hasil
 
 **Selesai kalau:** ada tabel porsi keluhan per kategori lengkap dengan selang kepercayaan, dan angka ketepatan tagger.
 
 ## Minggu 4 — Aplikasi dan publikasi
 
-- [ ] Aplikasi Streamlit (`app/streamlit_app.py`): halaman keluhan per kategori, coba ulasan, tentang model
-- [ ] Cek apakah model final muat di Streamlit Community Cloud. Kalau IndoBERT terlalu berat, aplikasi memakai model TF-IDF dan README menjelaskan alasannya
+- [x] Aplikasi Streamlit (`app/streamlit_app.py`): halaman keluhan per kategori, coba ulasan, tentang model
+- [x] Cek apakah model final muat di Streamlit Community Cloud. Kalau IndoBERT terlalu berat, aplikasi memakai model TF-IDF dan README menjelaskan alasannya
+  - Aplikasi memakai TF-IDF: model IndoBERT 498,5 MB melebihi batas 100 MB per file GitHub
 - [ ] Deploy ke Streamlit Community Cloud dari repo GitHub
-- [ ] Tulis ulang `README.md`: masalah → data dan keterbatasannya → pendekatan → hasil → keterbatasan → tautan aplikasi. Tambah `README.en.md`
+- [x] Tulis ulang `README.md`: masalah → data dan keterbatasannya → pendekatan → hasil → keterbatasan → tautan aplikasi. Tambah `README.en.md`
+  - Tautan aplikasi ditambahkan setelah deploy
 - [ ] Tambahkan ke portofolio
 
 **Selesai kalau:** aplikasi bisa dibuka lewat tautan publik, dan README menjawab ketiga pertanyaan di bagian "Masalah".

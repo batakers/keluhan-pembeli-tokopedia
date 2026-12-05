@@ -20,6 +20,7 @@ from __future__ import annotations
 import pandas as pd
 
 from src.config import CLEAN_FILE, DATA_PROCESSED, RAW_FILE
+from src.download import download_raw
 
 COLUMN_MAP = {
     "Category": "category",
@@ -90,6 +91,14 @@ def load_clean() -> pd.DataFrame:
     if not CLEAN_FILE.exists():
         raise FileNotFoundError(f"{CLEAN_FILE} belum ada. Jalankan dulu: python -m src.data")
     return pd.read_csv(CLEAN_FILE, encoding="utf-8")
+
+
+def ensure_clean() -> None:
+    """Pastikan data bersih ada; kalau belum, unduh (cek hash) dan bangun. Dipakai aplikasi di hosting."""
+    if CLEAN_FILE.exists():
+        return
+    download_raw()
+    main()
 
 
 def main() -> None:

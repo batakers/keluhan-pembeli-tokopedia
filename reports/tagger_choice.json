@@ -1,0 +1,9 @@
+{
+  "best": "tfidf",
+  "micro_f1_test": {
+    "keyword": 0.5333,
+    "tfidf": 0.6825
+  },
+  "tfidf_C": 3,
+  "selection_rule": "micro-F1 tertinggi di porsi test; seri -> keyword"
+}

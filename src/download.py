@@ -18,7 +18,8 @@ def sha256_of(path) -> str:
     return digest.hexdigest()
 
 
-def main() -> None:
+def download_raw() -> None:
+    """Unduh dataset mentah kalau belum ada atau hash-nya tidak cocok."""
     if RAW_FILE.exists() and sha256_of(RAW_FILE) == DATASET_SHA256:
         print(f"Sudah ada dan cocok: {RAW_FILE}")
         return
@@ -37,6 +38,10 @@ def main() -> None:
         )
     tmp.replace(RAW_FILE)
     print(f"Tersimpan: {RAW_FILE} (sha256 cocok)")
+
+
+def main() -> None:
+    download_raw()
 
 
 if __name__ == "__main__":

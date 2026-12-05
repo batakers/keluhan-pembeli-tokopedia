@@ -1,0 +1,2753 @@
+review_id,category,split,damaged,wrong_item,not_as_described,poor_quality,incomplete,shipping,packaging,seller_service,price_value,vague,other
+r0041,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0042,Computers and Laptops,train,1,0,0,1,0,0,0,0,0,0,0
+r0043,Computers and Laptops,test,1,0,0,0,0,0,0,0,0,0,0
+r0044,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0045,Computers and Laptops,test,0,0,0,0,0,0,0,1,0,0,0
+r0046,Computers and Laptops,test,0,0,0,0,0,0,0,1,0,0,0
+r0047,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0048,Computers and Laptops,test,0,1,0,0,1,0,0,0,0,0,0
+r0049,Computers and Laptops,test,1,0,0,0,0,0,0,0,0,0,0
+r0050,Computers and Laptops,test,1,0,0,0,0,0,0,1,0,0,0
+r0051,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0052,Computers and Laptops,val,0,0,0,0,1,1,0,1,0,0,0
+r0053,Computers and Laptops,train,1,0,0,0,0,0,1,0,0,0,0
+r0054,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0055,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0056,Computers and Laptops,train,0,0,1,0,0,0,0,0,0,0,0
+r0057,Computers and Laptops,test,1,0,0,0,0,0,0,0,0,0,0
+r0058,Computers and Laptops,test,0,0,0,1,0,0,0,0,0,0,0
+r0059,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0060,Computers and Laptops,test,0,0,1,0,0,0,0,0,0,0,0
+r0061,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0062,Computers and Laptops,val,0,0,0,0,0,0,0,0,0,1,0
+r0063,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0064,Computers and Laptops,train,0,0,1,0,0,0,0,0,0,0,0
+r0065,Computers and Laptops,train,0,0,0,0,0,1,0,0,0,1,0
+r0066,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0067,Computers and Laptops,train,1,0,0,0,0,0,0,1,0,0,0
+r0068,Computers and Laptops,train,0,0,1,0,0,0,0,0,0,0,0
+r0069,Computers and Laptops,train,1,0,0,0,0,1,0,1,0,0,0
+r0070,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0071,Computers and Laptops,test,1,0,0,0,0,0,0,0,0,0,0
+r0072,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0074,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0075,Computers and Laptops,val,0,0,0,1,0,1,0,1,1,0,0
+r0076,Computers and Laptops,val,0,0,0,0,0,1,0,1,0,0,0
+r0077,Computers and Laptops,test,0,0,0,1,0,0,0,0,0,0,0
+r0078,Computers and Laptops,test,0,0,0,1,0,0,0,0,0,0,0
+r0080,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0081,Computers and Laptops,train,0,1,0,0,0,0,0,1,0,0,0
+r0082,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0083,Computers and Laptops,train,0,0,0,0,0,1,0,1,0,0,0
+r0084,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0085,Computers and Laptops,val,0,0,0,0,0,0,0,0,0,1,0
+r0086,Computers and Laptops,train,0,0,0,0,0,1,0,0,0,0,0
+r0087,Computers and Laptops,train,0,0,1,0,0,0,0,0,0,0,0
+r0088,Computers and Laptops,train,0,0,0,0,1,1,0,0,0,0,0
+r0089,Computers and Laptops,train,0,0,0,0,0,0,1,0,0,0,0
+r0090,Computers and Laptops,train,1,0,0,1,0,0,0,0,0,0,0
+r0091,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0092,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0093,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0094,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0095,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0096,Computers and Laptops,test,1,0,0,1,0,0,0,0,0,0,0
+r0097,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0098,Computers and Laptops,val,0,0,0,1,0,0,0,1,0,0,0
+r0099,Computers and Laptops,train,0,0,1,1,0,0,0,0,0,0,0
+r0100,Computers and Laptops,train,1,0,0,0,0,1,0,0,0,0,0
+r0101,Computers and Laptops,val,0,0,0,0,0,0,0,0,0,1,0
+r0102,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0103,Computers and Laptops,train,0,0,0,0,0,1,0,1,0,0,0
+r0104,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0105,Computers and Laptops,train,0,0,0,1,0,0,0,1,0,0,0
+r0106,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0107,Computers and Laptops,train,1,0,0,0,0,1,0,0,0,0,0
+r0108,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0109,Computers and Laptops,test,1,0,0,0,0,0,0,0,0,0,0
+r0110,Computers and Laptops,train,1,0,0,0,0,0,0,1,0,0,0
+r0111,Computers and Laptops,val,1,0,0,0,0,0,0,1,0,0,0
+r0112,Computers and Laptops,val,0,0,0,1,0,0,0,0,0,0,0
+r0113,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0114,Computers and Laptops,test,0,0,0,0,1,0,0,0,0,0,0
+r0115,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0116,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0117,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0118,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0119,Computers and Laptops,test,0,0,0,0,0,0,0,0,0,1,0
+r0120,Computers and Laptops,val,0,1,0,0,0,0,0,1,0,0,0
+r0161,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0162,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0163,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0164,Computers and Laptops,test,1,0,0,1,0,0,0,0,0,0,0
+r0165,Computers and Laptops,train,0,0,0,0,0,0,1,0,0,0,0
+r0166,Computers and Laptops,train,1,0,0,0,0,0,1,1,0,0,0
+r0167,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0168,Computers and Laptops,train,1,0,0,0,0,0,0,1,0,0,0
+r0169,Computers and Laptops,train,1,0,0,0,0,0,1,0,0,0,0
+r0170,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0171,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0172,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,0,1
+r0173,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0174,Computers and Laptops,test,0,0,0,0,0,1,0,1,0,0,0
+r0175,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0176,Computers and Laptops,val,1,0,0,0,0,1,0,1,0,0,0
+r0177,Computers and Laptops,train,0,0,0,0,0,1,0,1,0,0,0
+r0178,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0179,Computers and Laptops,train,1,0,0,0,0,0,0,1,0,0,0
+r0180,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0181,Computers and Laptops,train,0,0,0,0,0,0,1,1,0,0,0
+r0182,Computers and Laptops,train,0,0,0,0,0,1,0,1,0,0,0
+r0183,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0184,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0185,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0186,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0187,Computers and Laptops,train,0,0,0,0,0,1,0,1,0,0,0
+r0188,Computers and Laptops,train,1,0,0,0,0,1,0,1,0,0,0
+r0189,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0192,Computers and Laptops,train,1,0,0,1,0,0,1,1,0,0,0
+r0193,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0194,Computers and Laptops,train,1,0,0,0,0,0,0,1,0,0,0
+r0195,Computers and Laptops,train,0,0,0,1,0,0,0,0,0,0,0
+r0196,Computers and Laptops,val,0,1,0,0,0,0,0,1,0,0,0
+r0197,Computers and Laptops,train,0,0,0,0,0,0,0,1,0,0,0
+r0198,Computers and Laptops,train,0,0,0,1,0,0,0,1,0,0,0
+r0199,Computers and Laptops,train,0,0,0,0,0,0,0,0,0,1,0
+r0200,Computers and Laptops,train,1,0,0,0,0,0,0,0,0,0,0
+r0241,Toys and Hobbies,test,1,0,0,0,0,0,0,0,0,1,0
+r0242,Toys and Hobbies,train,0,1,0,0,0,0,0,0,0,0,0
+r0243,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0244,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0245,Toys and Hobbies,train,1,0,0,0,0,1,0,1,0,0,0
+r0246,Toys and Hobbies,train,0,1,0,0,0,0,0,0,0,0,0
+r0247,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0248,Toys and Hobbies,val,0,0,0,1,0,0,0,0,0,0,0
+r0249,Toys and Hobbies,test,0,0,1,0,0,0,0,0,0,0,0
+r0250,Toys and Hobbies,test,0,1,0,0,0,0,0,0,0,0,0
+r0251,Toys and Hobbies,test,0,0,1,0,0,0,0,0,0,0,0
+r0252,Toys and Hobbies,train,0,1,0,0,0,0,0,0,0,0,0
+r0253,Toys and Hobbies,train,0,0,1,0,0,0,0,0,0,0,0
+r0254,Toys and Hobbies,train,0,0,0,1,0,0,0,0,1,0,0
+r0255,Toys and Hobbies,test,0,0,0,0,0,0,0,1,0,0,0
+r0256,Toys and Hobbies,test,0,0,0,0,0,0,0,0,0,1,0
+r0257,Toys and Hobbies,val,1,0,0,0,0,0,0,0,0,0,0
+r0258,Toys and Hobbies,val,1,0,0,0,0,0,0,0,0,0,0
+r0259,Toys and Hobbies,val,0,0,0,0,0,1,0,0,0,0,0
+r0260,Toys and Hobbies,val,0,0,0,1,0,0,0,0,0,0,0
+r0261,Toys and Hobbies,val,1,0,0,0,0,0,0,0,0,0,0
+r0262,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0263,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0264,Toys and Hobbies,train,1,0,0,0,0,1,0,0,0,0,0
+r0265,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0266,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0267,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0268,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0269,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0270,Toys and Hobbies,train,1,0,0,1,0,0,0,0,0,0,0
+r0271,Toys and Hobbies,train,0,0,0,0,0,1,0,1,0,0,0
+r0272,Toys and Hobbies,train,1,0,0,0,0,0,0,1,0,0,0
+r0273,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0274,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0275,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0276,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0277,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0278,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0279,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0280,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0283,Toys and Hobbies,test,0,0,0,1,0,0,0,0,0,0,0
+r0284,Toys and Hobbies,test,1,0,0,1,0,0,0,0,0,0,0
+r0285,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0286,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0287,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0290,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0291,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0292,Toys and Hobbies,train,1,0,0,1,0,0,0,0,0,0,0
+r0293,Toys and Hobbies,test,0,0,0,1,0,0,0,0,0,0,0
+r0294,Toys and Hobbies,test,0,0,0,1,0,0,0,0,0,0,0
+r0298,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0299,Toys and Hobbies,test,1,0,0,0,0,0,0,0,0,0,0
+r0300,Toys and Hobbies,test,1,0,0,1,0,0,0,0,0,0,0
+r0301,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0302,Toys and Hobbies,test,0,0,0,0,0,0,0,0,0,1,0
+r0303,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0304,Toys and Hobbies,train,1,0,0,0,0,0,0,1,0,0,0
+r0305,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0306,Toys and Hobbies,test,1,0,0,0,0,0,0,0,0,0,0
+r0307,Toys and Hobbies,test,1,0,0,0,0,0,1,0,0,0,0
+r0308,Toys and Hobbies,train,0,1,0,0,0,0,0,0,0,0,0
+r0309,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0310,Toys and Hobbies,train,0,1,0,0,0,0,0,0,0,0,0
+r0311,Toys and Hobbies,train,0,0,1,1,0,0,0,0,0,0,0
+r0312,Toys and Hobbies,train,0,1,0,0,0,0,0,1,0,0,0
+r0313,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0314,Toys and Hobbies,train,0,0,0,0,0,0,1,0,0,0,0
+r0315,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0316,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0317,Toys and Hobbies,train,0,0,0,0,0,1,0,1,0,0,0
+r0318,Toys and Hobbies,train,0,0,0,0,0,0,0,1,0,0,0
+r0319,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0320,Toys and Hobbies,train,0,0,0,1,0,1,0,0,0,0,0
+r0361,Toys and Hobbies,train,0,0,0,0,1,1,0,1,0,0,0
+r0362,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0363,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0364,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0365,Toys and Hobbies,test,1,0,0,0,0,0,0,1,0,0,0
+r0366,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0367,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0368,Toys and Hobbies,train,1,0,0,0,0,0,0,1,0,0,0
+r0369,Toys and Hobbies,val,0,0,0,1,0,1,0,0,0,0,0
+r0370,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0371,Toys and Hobbies,train,0,0,1,1,0,0,0,0,0,0,0
+r0372,Toys and Hobbies,train,0,0,1,1,0,0,0,0,0,0,0
+r0373,Toys and Hobbies,train,1,0,0,1,0,0,0,0,0,0,0
+r0374,Toys and Hobbies,train,0,0,1,1,0,0,0,0,0,0,0
+r0375,Toys and Hobbies,train,0,1,0,0,1,0,0,1,0,0,0
+r0376,Toys and Hobbies,test,0,0,0,0,1,0,0,1,0,0,0
+r0377,Toys and Hobbies,test,0,0,0,0,0,0,0,0,0,1,0
+r0378,Toys and Hobbies,test,0,1,0,0,0,0,0,0,0,0,0
+r0379,Toys and Hobbies,test,0,0,0,0,0,0,0,0,0,1,0
+r0380,Toys and Hobbies,test,0,0,0,1,0,0,0,0,0,0,0
+r0381,Toys and Hobbies,train,1,0,0,0,0,0,1,0,0,0,0
+r0382,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0383,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0384,Toys and Hobbies,train,0,0,1,1,0,0,0,0,0,0,0
+r0387,Toys and Hobbies,train,0,0,0,1,0,0,0,0,0,0,0
+r0388,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0389,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0390,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0391,Toys and Hobbies,train,0,0,0,0,0,0,0,0,0,1,0
+r0392,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0393,Toys and Hobbies,train,0,0,1,0,0,0,0,0,0,0,0
+r0394,Toys and Hobbies,train,0,0,0,0,0,0,0,1,0,0,0
+r0395,Toys and Hobbies,train,1,0,0,0,0,0,0,0,0,0,0
+r0396,Toys and Hobbies,val,0,0,0,0,0,1,0,1,0,0,0
+r0397,Toys and Hobbies,val,0,1,0,0,0,0,0,0,0,0,0
+r0398,Toys and Hobbies,val,0,1,0,1,0,0,0,0,0,0,0
+r0399,Toys and Hobbies,val,0,0,0,0,0,1,0,0,0,0,0
+r0400,Toys and Hobbies,train,0,1,0,0,1,0,0,1,0,0,0
+r0441,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0442,Food and Drink,test,0,0,1,0,0,0,0,0,0,0,0
+r0443,Food and Drink,test,0,0,0,0,0,0,0,1,0,0,0
+r0444,Food and Drink,train,0,0,0,0,0,0,0,1,0,0,0
+r0445,Food and Drink,test,0,0,0,0,0,0,1,0,0,0,0
+r0446,Food and Drink,train,0,0,0,0,0,0,1,0,0,0,0
+r0447,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0448,Food and Drink,train,1,0,0,0,0,0,1,0,0,0,0
+r0449,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0450,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0451,Food and Drink,train,1,0,0,0,0,0,1,0,0,0,0
+r0452,Food and Drink,train,0,0,0,0,1,1,0,0,0,0,0
+r0453,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0454,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0455,Food and Drink,train,0,1,0,0,1,0,0,0,0,0,0
+r0456,Food and Drink,train,0,0,0,0,0,0,1,0,0,0,0
+r0457,Food and Drink,train,1,0,0,0,0,0,1,1,0,0,0
+r0458,Food and Drink,test,0,0,1,0,0,0,0,0,0,0,0
+r0459,Food and Drink,val,0,0,0,0,0,1,0,0,0,0,0
+r0460,Food and Drink,val,0,0,0,0,0,0,0,0,0,1,0
+r0461,Food and Drink,train,0,0,0,0,0,0,0,1,0,0,0
+r0462,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0463,Food and Drink,test,1,0,0,0,0,0,0,0,0,0,0
+r0464,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0465,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0466,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0467,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0468,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0469,Food and Drink,test,0,1,0,0,0,0,0,1,0,0,0
+r0470,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0471,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0472,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0473,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0474,Food and Drink,train,1,0,0,0,0,0,0,0,0,0,0
+r0475,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0476,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0477,Food and Drink,train,0,1,0,0,0,0,0,0,0,0,0
+r0478,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0479,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0480,Food and Drink,test,0,0,0,0,0,1,0,1,0,0,0
+r0481,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0482,Food and Drink,val,1,0,0,0,0,0,0,0,0,0,0
+r0483,Food and Drink,val,0,1,0,0,0,0,0,1,0,0,0
+r0484,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0485,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0486,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0487,Food and Drink,test,0,0,0,0,0,0,0,1,0,0,0
+r0488,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0489,Food and Drink,train,1,0,0,1,0,0,0,0,0,0,0
+r0490,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0491,Food and Drink,train,1,0,0,1,0,0,1,0,0,0,0
+r0492,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0493,Food and Drink,train,0,1,0,0,1,0,0,0,0,0,0
+r0494,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0495,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0496,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0497,Food and Drink,val,0,0,0,0,0,0,0,0,0,1,0
+r0499,Food and Drink,train,1,1,0,0,0,0,0,1,0,0,0
+r0500,Food and Drink,test,1,0,0,0,0,0,0,0,0,0,0
+r0502,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0503,Food and Drink,train,0,0,0,0,0,1,0,0,0,0,0
+r0504,Food and Drink,test,0,1,0,0,0,0,0,0,0,0,0
+r0505,Food and Drink,train,1,0,0,0,0,1,0,1,0,0,0
+r0506,Food and Drink,train,0,0,1,0,0,0,0,0,0,0,0
+r0507,Food and Drink,val,0,0,0,0,0,0,0,0,0,1,0
+r0508,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0509,Food and Drink,train,0,0,0,0,0,1,0,0,0,0,0
+r0510,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0511,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0512,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0513,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0514,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0515,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0516,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0517,Food and Drink,train,1,0,0,1,0,0,0,0,0,0,0
+r0518,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0519,Food and Drink,train,1,0,0,0,0,0,0,0,0,0,0
+r0520,Food and Drink,train,1,0,0,1,0,0,0,0,0,0,0
+r0561,Food and Drink,train,0,0,0,0,0,1,0,0,0,0,0
+r0562,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0563,Food and Drink,train,0,1,0,0,0,0,0,0,0,0,0
+r0564,Food and Drink,val,0,0,0,0,0,1,0,1,0,0,0
+r0565,Food and Drink,val,0,0,0,0,0,1,0,0,0,0,0
+r0566,Food and Drink,test,1,0,0,1,0,0,0,0,0,0,0
+r0567,Food and Drink,test,0,0,0,0,0,0,0,0,0,1,0
+r0568,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0569,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0570,Food and Drink,train,0,1,0,0,0,0,0,0,0,0,0
+r0571,Food and Drink,train,1,0,0,0,0,0,1,0,0,0,0
+r0572,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0573,Food and Drink,train,0,1,0,0,1,0,0,0,0,0,0
+r0574,Food and Drink,test,0,0,0,0,0,0,0,1,0,0,0
+r0575,Food and Drink,test,1,0,0,0,0,0,1,1,0,0,0
+r0576,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0577,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0578,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0579,Food and Drink,train,1,0,0,1,0,0,0,1,0,0,0
+r0580,Food and Drink,train,0,0,0,1,0,0,0,0,0,0,0
+r0581,Food and Drink,train,1,0,0,0,1,0,0,1,0,0,0
+r0582,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0583,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0584,Food and Drink,train,0,0,0,0,0,1,0,0,0,0,0
+r0585,Food and Drink,test,1,0,0,0,0,0,0,1,0,0,0
+r0586,Food and Drink,train,0,0,0,0,0,1,0,0,0,0,0
+r0587,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0588,Food and Drink,train,0,0,0,0,0,1,0,1,0,0,0
+r0589,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0590,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0591,Food and Drink,val,1,0,0,0,0,0,1,0,0,0,0
+r0592,Food and Drink,train,1,0,0,0,0,1,1,0,0,0,0
+r0593,Food and Drink,test,0,0,0,1,0,0,0,0,0,0,0
+r0594,Food and Drink,test,1,0,1,0,0,0,0,0,0,0,0
+r0595,Food and Drink,test,0,0,0,1,0,0,0,1,0,0,0
+r0596,Food and Drink,train,0,0,0,1,1,0,0,0,1,0,0
+r0597,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0598,Food and Drink,train,0,0,0,0,0,0,0,0,0,1,0
+r0599,Food and Drink,train,1,0,0,1,0,0,0,0,0,0,0
+r0641,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0642,Office & Stationery,train,0,1,0,0,1,0,0,0,0,0,0
+r0643,Office & Stationery,train,0,0,0,1,0,0,0,0,0,0,0
+r0644,Office & Stationery,train,0,0,0,0,0,0,0,0,0,1,0
+r0645,Office & Stationery,val,0,0,0,0,1,0,0,0,0,0,0
+r0646,Office & Stationery,val,0,0,0,0,1,1,0,1,0,0,0
+r0647,Office & Stationery,val,0,0,0,0,0,1,0,1,0,0,0
+r0648,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0649,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0650,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0651,Office & Stationery,test,0,0,0,0,0,0,0,0,0,1,0
+r0652,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0653,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0654,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0655,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0656,Office & Stationery,train,0,0,1,0,0,0,0,1,0,0,0
+r0658,Office & Stationery,test,0,0,0,0,0,0,0,1,0,0,0
+r0659,Office & Stationery,test,1,0,0,0,0,0,1,0,0,0,0
+r0660,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0661,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0662,Office & Stationery,test,0,0,0,0,0,0,0,0,0,1,0
+r0663,Office & Stationery,test,0,1,1,0,0,0,0,0,0,0,0
+r0665,Office & Stationery,train,0,0,0,0,0,0,1,0,0,0,0
+r0666,Office & Stationery,train,0,0,1,1,0,0,0,0,0,0,0
+r0667,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0668,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0669,Office & Stationery,val,0,0,0,1,0,0,0,0,0,0,0
+r0670,Office & Stationery,val,0,0,0,1,0,0,0,0,0,0,0
+r0671,Office & Stationery,val,0,0,1,0,0,0,0,0,0,0,0
+r0672,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0673,Office & Stationery,train,0,0,0,0,0,0,0,1,0,1,0
+r0674,Office & Stationery,train,0,0,0,1,0,0,0,0,0,0,0
+r0675,Office & Stationery,test,0,0,0,0,0,0,0,0,0,1,0
+r0676,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0677,Office & Stationery,test,0,1,0,0,0,0,0,1,0,0,0
+r0678,Office & Stationery,train,1,0,0,0,0,0,0,1,0,0,0
+r0679,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0680,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0681,Office & Stationery,train,0,0,0,1,0,0,0,0,0,0,0
+r0682,Office & Stationery,train,0,0,0,0,0,0,0,0,0,1,0
+r0683,Office & Stationery,train,0,0,0,0,0,0,1,0,0,0,0
+r0684,Office & Stationery,train,0,1,0,0,1,0,0,0,0,0,0
+r0685,Office & Stationery,val,1,0,0,0,0,0,0,0,0,0,0
+r0686,Office & Stationery,val,0,0,0,1,0,0,0,0,0,0,0
+r0687,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0688,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0689,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0690,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0691,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0692,Office & Stationery,train,0,0,0,0,0,0,1,0,0,0,0
+r0693,Office & Stationery,val,0,0,0,0,0,0,0,1,0,0,0
+r0694,Office & Stationery,val,0,0,0,0,0,0,0,1,0,0,0
+r0695,Office & Stationery,val,0,0,0,0,0,1,0,0,0,0,0
+r0696,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0697,Office & Stationery,train,0,0,0,0,0,0,1,1,0,0,0
+r0698,Office & Stationery,train,0,1,0,0,0,0,0,1,0,0,0
+r0699,Office & Stationery,train,0,0,0,0,0,1,0,0,0,0,0
+r0700,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0701,Office & Stationery,train,1,1,0,0,0,0,0,0,0,0,0
+r0702,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0703,Office & Stationery,test,0,0,1,1,0,0,0,0,0,0,0
+r0705,Office & Stationery,train,0,0,0,0,0,1,0,0,0,0,0
+r0706,Office & Stationery,val,0,0,0,0,1,1,0,1,0,0,0
+r0707,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0708,Office & Stationery,val,0,0,0,0,0,0,0,0,0,1,0
+r0709,Office & Stationery,train,0,0,0,0,0,0,0,0,0,1,0
+r0710,Office & Stationery,test,0,0,0,0,0,0,0,0,0,1,0
+r0712,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0714,Office & Stationery,test,0,0,0,0,0,1,0,0,0,0,0
+r0715,Office & Stationery,test,0,0,0,0,0,1,0,1,0,0,0
+r0716,Office & Stationery,train,0,0,0,0,0,1,0,0,0,0,0
+r0717,Office & Stationery,test,0,0,0,0,0,0,0,0,0,1,0
+r0718,Office & Stationery,test,0,1,0,0,0,0,0,0,0,0,0
+r0719,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0720,Office & Stationery,train,0,0,0,0,0,1,0,0,0,0,0
+r0761,Office & Stationery,train,0,0,0,0,1,0,0,0,0,0,0
+r0762,Office & Stationery,test,0,0,1,0,0,0,0,0,0,0,0
+r0763,Office & Stationery,train,0,0,0,0,0,0,0,0,0,1,0
+r0764,Office & Stationery,val,1,0,0,0,0,0,0,0,0,0,0
+r0765,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0766,Office & Stationery,test,0,1,0,0,1,0,0,1,0,0,0
+r0767,Office & Stationery,train,0,0,0,0,1,0,0,1,0,0,0
+r0768,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0769,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0771,Office & Stationery,train,1,0,0,0,0,0,1,1,0,0,0
+r0772,Office & Stationery,val,1,0,0,0,0,0,0,0,0,0,0
+r0773,Office & Stationery,val,1,0,0,0,0,0,0,0,0,0,0
+r0774,Office & Stationery,train,1,0,0,0,0,0,0,0,0,0,0
+r0775,Office & Stationery,val,0,0,0,0,0,1,0,0,0,1,0
+r0776,Office & Stationery,train,1,0,0,0,0,0,0,1,0,0,0
+r0777,Office & Stationery,train,0,1,0,0,1,0,0,1,0,0,0
+r0778,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0779,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0781,Office & Stationery,train,0,0,0,0,0,0,0,0,0,1,0
+r0782,Office & Stationery,test,1,0,0,0,0,0,0,0,0,0,0
+r0783,Office & Stationery,test,0,0,0,0,0,0,0,1,0,0,0
+r0784,Office & Stationery,test,0,0,0,0,0,0,0,1,0,0,0
+r0785,Office & Stationery,test,0,0,1,0,0,0,0,1,0,0,0
+r0788,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0789,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0790,Office & Stationery,train,0,1,0,0,0,1,0,0,0,0,0
+r0791,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0792,Office & Stationery,train,0,1,0,0,0,0,0,1,0,0,0
+r0794,Office & Stationery,train,0,0,0,0,0,1,0,1,0,0,0
+r0795,Office & Stationery,train,0,1,0,0,0,0,0,0,0,0,0
+r0796,Office & Stationery,train,0,0,0,0,0,0,0,1,0,0,0
+r0797,Office & Stationery,test,1,0,0,0,0,0,1,0,0,0,0
+r0798,Office & Stationery,test,1,0,0,0,0,0,0,0,0,0,0
+r0799,Office & Stationery,train,1,0,0,0,0,0,1,0,0,0,0
+r0800,Office & Stationery,train,1,0,0,0,0,1,0,0,0,0,0
+r0841,Automotive,val,0,1,1,0,0,0,0,0,0,0,0
+r0842,Automotive,val,0,0,0,0,0,1,0,1,0,0,0
+r0843,Automotive,val,1,0,0,0,0,0,0,0,0,0,0
+r0844,Automotive,train,0,0,0,0,0,0,0,1,0,0,0
+r0845,Automotive,train,0,0,1,0,0,0,0,0,0,1,0
+r0846,Automotive,train,0,0,0,0,0,1,0,0,0,0,0
+r0847,Automotive,train,1,0,0,0,0,0,1,1,0,0,0
+r0848,Automotive,train,0,0,1,0,0,0,0,0,0,0,0
+r0849,Automotive,train,1,1,0,0,0,0,0,1,0,0,0
+r0850,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0851,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0852,Automotive,train,0,1,1,0,0,0,0,0,0,0,0
+r0853,Automotive,test,0,0,1,1,0,0,0,0,0,0,0
+r0854,Automotive,train,0,0,1,0,0,0,0,0,0,0,0
+r0855,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0856,Automotive,train,0,0,0,0,0,1,1,0,0,0,0
+r0857,Automotive,test,1,0,0,0,0,0,0,0,0,0,0
+r0858,Automotive,test,0,0,0,0,0,0,0,1,0,0,0
+r0859,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0860,Automotive,train,1,0,0,0,0,1,0,1,0,0,0
+r0861,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0862,Automotive,train,1,0,0,0,0,0,1,0,0,0,0
+r0863,Automotive,test,0,0,0,0,0,0,0,1,0,0,0
+r0864,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0867,Automotive,test,0,1,0,0,0,0,0,0,0,0,0
+r0868,Automotive,test,0,1,0,0,0,0,0,0,0,0,0
+r0869,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0870,Automotive,test,1,0,0,0,0,0,1,0,0,0,0
+r0871,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0872,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0873,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0874,Automotive,val,0,0,0,1,0,0,0,0,0,0,0
+r0875,Automotive,val,1,0,0,0,0,0,0,0,0,0,0
+r0876,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0877,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0878,Automotive,train,1,0,0,0,0,1,0,0,0,0,0
+r0879,Automotive,train,1,0,0,0,0,0,0,1,0,0,0
+r0880,Automotive,train,0,1,0,0,0,1,0,1,0,0,0
+r0881,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0882,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0883,Automotive,train,1,0,0,0,0,0,0,1,0,0,0
+r0884,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0885,Automotive,train,1,0,0,0,0,0,0,1,0,0,0
+r0886,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0887,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0888,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0889,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0890,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0891,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0892,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0893,Automotive,train,1,0,0,0,0,0,1,0,0,0,0
+r0894,Automotive,val,0,0,0,1,0,0,0,0,0,0,0
+r0895,Automotive,train,1,0,0,0,0,0,0,0,0,1,0
+r0896,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0897,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0898,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0899,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0900,Automotive,val,1,0,0,0,0,0,0,0,0,0,0
+r0901,Automotive,val,0,0,0,1,0,0,0,0,0,0,0
+r0902,Automotive,val,0,0,0,0,0,1,0,0,0,0,0
+r0903,Automotive,val,0,0,0,1,0,1,0,0,0,0,0
+r0904,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0905,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0906,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0907,Automotive,train,0,0,0,0,0,1,0,1,0,0,0
+r0908,Automotive,train,0,1,0,0,0,1,0,1,0,0,0
+r0909,Automotive,train,0,1,0,0,0,0,0,1,0,0,0
+r0910,Automotive,train,0,0,1,0,0,0,0,1,0,0,0
+r0911,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0912,Automotive,train,0,0,0,0,1,1,0,1,0,0,0
+r0913,Automotive,train,0,1,0,0,1,0,0,0,0,0,0
+r0914,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0915,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0916,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0917,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0918,Automotive,train,0,1,0,0,0,1,0,0,0,0,0
+r0919,Automotive,test,0,1,0,0,0,0,0,0,0,0,0
+r0920,Automotive,val,0,0,0,0,0,0,0,0,0,1,0
+r0961,Automotive,val,0,1,0,0,1,0,0,0,0,0,0
+r0962,Automotive,val,1,0,0,1,0,0,0,0,0,1,0
+r0963,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0964,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0965,Automotive,train,0,0,0,1,0,1,0,1,0,0,0
+r0966,Automotive,train,0,0,0,0,0,0,0,1,0,0,0
+r0967,Automotive,train,1,0,0,0,0,0,0,1,0,0,0
+r0968,Automotive,train,0,0,0,0,0,0,1,0,0,0,0
+r0969,Automotive,train,0,0,0,1,0,0,0,0,0,1,0
+r0970,Automotive,test,1,0,0,0,1,0,0,0,0,0,0
+r0971,Automotive,test,0,0,1,0,0,0,0,0,0,0,0
+r0972,Automotive,val,1,0,0,0,0,0,0,0,0,0,0
+r0973,Automotive,val,1,0,0,0,0,0,0,0,0,0,0
+r0974,Automotive,train,0,0,0,0,0,1,0,1,0,0,0
+r0975,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0976,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0977,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0978,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0979,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0980,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0981,Automotive,train,1,0,0,0,0,0,0,0,0,0,0
+r0982,Automotive,test,0,1,1,0,0,0,0,0,0,0,0
+r0983,Automotive,test,0,1,0,0,0,0,0,0,0,0,0
+r0984,Automotive,test,0,1,0,0,0,0,0,0,0,0,0
+r0985,Automotive,test,0,0,0,0,0,0,0,0,0,1,0
+r0986,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0987,Automotive,train,0,1,0,0,0,1,0,0,0,0,0
+r0988,Automotive,train,0,0,0,0,0,0,0,0,0,1,0
+r0990,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0991,Automotive,train,0,0,1,0,0,0,0,0,0,0,0
+r0992,Automotive,train,0,0,0,1,0,0,0,0,0,0,0
+r0993,Automotive,train,1,0,0,1,0,0,0,0,0,0,0
+r0994,Automotive,train,0,0,0,0,0,1,0,0,0,0,0
+r0995,Automotive,train,0,1,0,0,0,0,0,0,0,0,0
+r0996,Automotive,val,0,1,0,0,0,0,0,0,0,0,0
+r0997,Automotive,val,0,0,0,1,0,0,0,0,0,0,0
+r0998,Automotive,train,0,0,1,0,0,0,0,0,0,0,0
+r0999,Automotive,train,0,1,0,0,1,0,0,1,0,0,0
+r1000,Automotive,train,0,0,0,0,0,0,0,1,0,0,0
+r1041,Animal Care,train,0,0,1,1,0,0,0,0,0,0,0
+r1042,Animal Care,train,0,0,0,0,0,0,1,0,0,0,0
+r1043,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1044,Animal Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1045,Animal Care,test,0,0,0,1,0,0,0,0,0,0,0
+r1046,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1047,Animal Care,train,0,0,1,1,0,0,0,0,0,0,0
+r1048,Animal Care,train,0,0,1,1,0,0,0,0,0,0,0
+r1049,Animal Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1050,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1051,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1052,Animal Care,train,0,1,0,0,0,1,0,1,0,0,0
+r1053,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1054,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1055,Animal Care,train,0,0,1,0,0,0,0,0,0,0,0
+r1056,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1057,Animal Care,test,0,0,0,1,0,0,0,0,0,0,0
+r1058,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1059,Animal Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1060,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1061,Animal Care,test,0,0,0,0,1,0,0,0,0,0,0
+r1062,Animal Care,test,0,0,0,0,0,0,0,0,1,0,0
+r1063,Animal Care,val,0,0,0,0,0,1,0,1,0,0,0
+r1064,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1065,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1066,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1067,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1068,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1069,Animal Care,test,1,0,0,0,0,1,0,1,0,0,0
+r1070,Animal Care,test,0,1,0,0,0,0,0,0,0,0,0
+r1071,Animal Care,test,0,0,0,0,0,0,1,0,0,0,0
+r1073,Animal Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1074,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1075,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1076,Animal Care,train,0,1,0,1,0,0,0,0,0,0,0
+r1077,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1078,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1079,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1080,Animal Care,train,0,0,0,0,0,1,0,0,0,0,0
+r1081,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1082,Animal Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1083,Animal Care,test,0,0,0,0,0,0,1,0,0,0,0
+r1084,Animal Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1085,Animal Care,test,0,1,0,0,0,1,0,1,0,0,0
+r1086,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1087,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1088,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1089,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1090,Animal Care,train,0,1,0,0,1,0,0,0,0,0,0
+r1091,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1092,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1093,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1094,Animal Care,val,0,0,0,0,1,0,0,1,0,0,0
+r1095,Animal Care,val,0,1,0,0,0,0,0,1,0,0,0
+r1096,Animal Care,val,0,0,0,0,0,0,0,0,0,1,0
+r1097,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1099,Animal Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1100,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1101,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1102,Animal Care,train,0,0,1,0,0,0,0,0,0,0,0
+r1103,Animal Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1107,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1108,Animal Care,train,0,1,0,0,1,0,0,0,0,0,0
+r1109,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1110,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1111,Animal Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1112,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1113,Animal Care,test,1,0,0,0,0,0,1,0,0,0,0
+r1114,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1115,Animal Care,train,0,1,0,0,1,0,0,0,0,0,0
+r1116,Animal Care,train,1,0,0,0,0,0,0,1,0,0,0
+r1117,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1118,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1119,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1120,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1161,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1162,Animal Care,train,0,0,0,0,1,1,0,1,0,0,0
+r1163,Animal Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1164,Animal Care,test,0,1,0,0,0,0,0,0,0,0,0
+r1165,Animal Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1166,Animal Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1167,Animal Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1168,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1169,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1170,Animal Care,test,0,1,0,0,1,1,0,1,0,0,0
+r1171,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1173,Animal Care,test,0,0,1,0,0,0,0,0,0,0,0
+r1174,Animal Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1175,Animal Care,val,0,0,0,0,0,1,0,1,0,0,0
+r1176,Animal Care,val,1,0,0,0,0,0,0,0,0,0,0
+r1177,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1181,Animal Care,test,0,1,0,0,0,0,0,0,0,0,0
+r1182,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1183,Animal Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1184,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1185,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1186,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1187,Animal Care,train,0,0,0,1,0,0,0,1,0,0,0
+r1188,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1189,Animal Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1192,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1193,Animal Care,val,0,1,0,0,0,0,0,1,0,0,0
+r1195,Animal Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1196,Animal Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1197,Animal Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1198,Animal Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1199,Animal Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1200,Animal Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1241,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1242,Body Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1243,Body Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1244,Body Care,train,0,0,0,0,0,1,0,0,0,0,0
+r1245,Body Care,train,0,0,1,0,0,0,0,0,0,0,0
+r1246,Body Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1247,Body Care,test,0,0,0,0,0,1,0,0,0,0,0
+r1248,Body Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1249,Body Care,test,1,0,0,0,0,0,0,1,0,0,0
+r1250,Body Care,test,1,0,0,0,0,1,1,0,0,0,0
+r1251,Body Care,test,0,0,0,0,1,1,0,1,0,0,0
+r1252,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1253,Body Care,train,0,0,0,0,1,0,0,0,0,0,0
+r1254,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1255,Body Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1256,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1257,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1258,Body Care,train,0,0,0,1,0,0,0,0,1,0,0
+r1259,Body Care,train,0,1,0,0,0,0,0,1,0,0,0
+r1260,Body Care,train,1,0,0,0,0,0,0,1,0,0,0
+r1261,Body Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1262,Body Care,train,1,0,0,0,0,0,0,1,0,0,0
+r1263,Body Care,test,0,0,0,1,0,0,0,0,0,0,0
+r1264,Body Care,test,0,0,0,1,0,0,0,0,0,0,0
+r1265,Body Care,train,1,0,0,1,0,0,0,0,0,0,0
+r1266,Body Care,val,0,0,0,0,0,0,1,0,0,0,0
+r1267,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1268,Body Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1269,Body Care,test,0,0,0,0,0,1,0,0,0,0,0
+r1270,Body Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1271,Body Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1272,Body Care,test,1,0,0,0,0,0,0,0,0,0,0
+r1273,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1274,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1275,Body Care,val,0,0,0,1,0,0,0,0,0,0,0
+r1276,Body Care,val,1,0,0,1,0,0,0,0,0,0,0
+r1277,Body Care,val,0,0,0,1,0,0,0,0,0,0,0
+r1278,Body Care,val,0,0,1,1,0,0,0,0,0,0,0
+r1279,Body Care,val,0,0,0,1,0,0,0,0,0,0,0
+r1280,Body Care,val,1,0,0,1,0,0,0,0,0,0,0
+r1281,Body Care,test,0,0,0,0,0,1,0,0,0,0,0
+r1282,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1283,Body Care,train,0,0,0,0,0,0,0,0,0,0,1
+r1284,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1285,Body Care,train,0,0,0,0,1,0,0,0,0,0,0
+r1286,Body Care,train,0,0,0,0,0,0,0,1,0,0,1
+r1287,Body Care,train,0,0,0,0,0,1,0,0,0,0,0
+r1288,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1289,Body Care,train,0,0,0,1,0,0,0,1,0,0,0
+r1290,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1291,Body Care,train,0,0,0,1,0,0,1,0,0,0,0
+r1292,Body Care,train,0,0,0,0,0,1,0,0,0,0,0
+r1293,Body Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1294,Body Care,val,1,0,0,0,0,0,0,0,0,0,0
+r1295,Body Care,val,0,0,0,0,0,1,0,0,0,0,0
+r1296,Body Care,val,0,0,0,0,0,1,0,0,0,0,0
+r1297,Body Care,val,0,1,0,0,0,1,0,1,0,0,0
+r1299,Body Care,train,0,0,0,0,1,0,0,0,0,0,0
+r1300,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1301,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1302,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1303,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1304,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1305,Body Care,train,1,0,0,0,0,0,0,0,0,0,0
+r1306,Body Care,train,1,0,1,0,0,0,0,0,0,0,0
+r1307,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1308,Body Care,train,1,0,0,1,0,0,0,0,0,0,0
+r1309,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1310,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1311,Body Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1312,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1313,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1314,Body Care,val,0,0,0,0,1,0,0,1,0,0,0
+r1315,Body Care,val,0,0,0,1,0,0,0,0,0,0,0
+r1316,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1317,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1318,Body Care,train,0,0,0,0,1,0,0,1,0,0,0
+r1319,Body Care,train,0,0,0,0,1,0,0,0,0,0,0
+r1320,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1361,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1362,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1363,Body Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1364,Body Care,test,0,0,0,0,0,1,0,0,0,0,0
+r1365,Body Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1367,Body Care,train,1,0,0,0,1,0,0,1,0,0,0
+r1368,Body Care,train,0,0,0,1,0,0,0,1,0,0,0
+r1369,Body Care,train,0,0,0,0,1,0,0,1,0,0,0
+r1370,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1371,Body Care,train,0,0,0,1,0,0,0,0,0,0,0
+r1372,Body Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1373,Body Care,train,1,0,0,0,0,0,1,1,0,0,0
+r1374,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1375,Body Care,train,0,0,0,0,0,0,0,1,0,0,0
+r1376,Body Care,train,0,1,0,0,0,0,0,0,0,0,0
+r1377,Body Care,train,0,0,0,0,0,0,1,0,0,0,0
+r1378,Body Care,train,0,0,0,0,1,0,0,1,0,0,0
+r1379,Body Care,train,0,0,0,0,0,1,0,1,0,0,0
+r1380,Body Care,train,0,0,0,0,0,0,0,0,0,1,0
+r1381,Body Care,val,0,0,0,0,0,0,0,1,0,0,0
+r1382,Body Care,val,0,0,0,0,0,1,0,1,0,0,0
+r1383,Body Care,val,0,0,0,0,0,0,0,1,0,0,0
+r1384,Body Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1385,Body Care,val,0,0,0,0,0,1,0,1,0,0,0
+r1386,Body Care,val,0,0,0,0,1,0,0,0,0,0,0
+r1387,Body Care,train,0,0,0,0,1,0,0,1,0,0,0
+r1388,Body Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1389,Body Care,train,0,0,0,0,0,0,1,0,0,0,0
+r1390,Body Care,test,0,0,0,1,0,0,0,0,0,0,0
+r1391,Body Care,test,1,0,0,0,0,0,1,0,0,0,0
+r1392,Body Care,train,1,0,0,0,0,0,1,0,0,0,0
+r1395,Body Care,test,0,0,0,0,0,1,0,1,0,0,0
+r1396,Body Care,test,0,0,0,0,0,0,0,0,0,1,0
+r1397,Body Care,test,0,0,0,0,0,0,0,1,0,0,0
+r1398,Body Care,test,1,0,0,0,0,0,1,0,0,0,0
+r1399,Body Care,val,0,0,1,1,0,0,0,0,0,0,0
+r1400,Body Care,val,1,0,0,0,0,0,0,0,0,0,0
+r1441,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,1,0
+r1442,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1443,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1444,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,0,0
+r1445,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1446,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,0,1
+r1447,Party Supplies and Craft,test,1,0,0,0,0,1,0,1,0,0,0
+r1448,Party Supplies and Craft,test,1,0,0,0,0,0,0,0,0,0,0
+r1449,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1450,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1451,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1452,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1453,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1454,Party Supplies and Craft,train,1,0,0,0,0,0,1,1,0,0,0
+r1455,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1456,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1457,Party Supplies and Craft,test,0,0,0,0,0,1,0,1,0,0,0
+r1459,Party Supplies and Craft,train,0,0,0,0,1,0,0,1,0,0,0
+r1460,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,0,0
+r1461,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1462,Party Supplies and Craft,test,0,0,0,0,0,0,0,0,0,1,0
+r1463,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1464,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1465,Party Supplies and Craft,test,1,0,0,0,0,0,0,0,0,0,0
+r1466,Party Supplies and Craft,train,0,0,0,0,0,0,0,1,0,0,0
+r1467,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,0,0
+r1468,Party Supplies and Craft,train,0,0,1,0,0,0,0,0,0,0,0
+r1469,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1470,Party Supplies and Craft,val,1,0,0,0,0,0,0,1,0,0,0
+r1471,Party Supplies and Craft,val,0,0,1,1,0,0,0,0,0,0,0
+r1472,Party Supplies and Craft,val,0,0,1,0,0,0,0,0,0,0,0
+r1473,Party Supplies and Craft,val,0,0,1,0,0,0,0,0,0,0,0
+r1474,Party Supplies and Craft,val,0,0,0,0,0,0,0,0,0,1,0
+r1475,Party Supplies and Craft,val,1,0,0,0,0,0,0,0,0,0,0
+r1476,Party Supplies and Craft,val,0,0,0,0,0,0,0,0,0,1,0
+r1477,Party Supplies and Craft,val,1,0,0,0,0,0,0,0,0,0,0
+r1478,Party Supplies and Craft,train,0,0,0,0,1,0,0,1,0,0,0
+r1479,Party Supplies and Craft,train,0,0,0,0,0,0,0,1,0,0,0
+r1480,Party Supplies and Craft,train,0,0,1,1,0,0,0,0,0,0,0
+r1481,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1482,Party Supplies and Craft,train,1,0,0,0,0,0,1,0,0,0,0
+r1483,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,1
+r1484,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,0,0
+r1485,Party Supplies and Craft,train,1,0,0,0,0,0,1,0,0,0,0
+r1486,Party Supplies and Craft,test,0,0,0,0,0,0,0,1,0,0,0
+r1487,Party Supplies and Craft,test,0,1,0,0,1,0,0,1,0,0,0
+r1488,Party Supplies and Craft,test,0,1,0,0,1,0,0,0,0,0,0
+r1489,Party Supplies and Craft,test,0,0,0,0,0,0,0,0,0,1,0
+r1490,Party Supplies and Craft,test,0,0,0,1,0,0,0,0,0,0,0
+r1491,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1492,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1493,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1494,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1495,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1496,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1497,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1498,Party Supplies and Craft,train,1,1,0,0,0,0,0,1,0,0,0
+r1499,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1500,Party Supplies and Craft,val,1,0,0,0,1,0,0,0,0,0,0
+r1502,Party Supplies and Craft,val,1,0,0,1,0,0,0,0,0,0,0
+r1503,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1504,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1505,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1506,Party Supplies and Craft,train,0,0,0,0,0,1,0,0,0,0,0
+r1507,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1508,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1509,Party Supplies and Craft,train,0,1,0,0,0,0,0,0,0,0,0
+r1510,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1513,Party Supplies and Craft,test,0,0,0,1,0,0,0,0,0,1,0
+r1514,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1515,Party Supplies and Craft,test,0,0,0,0,0,0,0,0,0,1,0
+r1516,Party Supplies and Craft,test,0,0,0,0,0,1,0,1,0,0,0
+r1517,Party Supplies and Craft,test,0,0,0,1,0,0,0,0,0,0,0
+r1518,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1519,Party Supplies and Craft,test,0,0,0,0,0,1,0,1,0,0,0
+r1520,Party Supplies and Craft,test,0,0,0,0,0,0,1,0,0,0,0
+r1561,Party Supplies and Craft,train,0,0,0,0,0,0,0,1,0,0,0
+r1562,Party Supplies and Craft,test,0,0,1,1,0,0,0,0,0,0,0
+r1563,Party Supplies and Craft,test,1,0,0,0,0,0,0,0,0,0,0
+r1564,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1565,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1566,Party Supplies and Craft,train,0,0,0,0,0,1,0,1,0,0,0
+r1567,Party Supplies and Craft,train,1,0,0,0,0,0,1,0,0,0,0
+r1568,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1569,Party Supplies and Craft,train,0,0,0,0,0,0,0,1,0,0,0
+r1570,Party Supplies and Craft,train,0,0,0,0,1,0,0,1,0,0,0
+r1571,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1572,Party Supplies and Craft,train,0,0,0,0,0,0,0,1,0,0,0
+r1573,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1574,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1575,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1576,Party Supplies and Craft,train,0,0,0,0,1,0,0,0,0,0,0
+r1577,Party Supplies and Craft,train,0,0,1,0,0,0,0,0,0,0,0
+r1578,Party Supplies and Craft,train,1,0,0,0,0,0,1,0,0,0,0
+r1579,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1580,Party Supplies and Craft,train,1,0,0,1,0,0,0,0,0,0,0
+r1581,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1582,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,1,0
+r1583,Party Supplies and Craft,train,0,0,1,0,0,0,0,0,0,0,0
+r1584,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1585,Party Supplies and Craft,train,1,0,0,1,0,0,0,1,0,0,0
+r1586,Party Supplies and Craft,train,0,0,0,0,1,0,0,0,0,0,0
+r1587,Party Supplies and Craft,train,0,1,0,0,1,1,0,1,0,0,0
+r1588,Party Supplies and Craft,val,0,0,0,1,0,0,0,0,0,0,0
+r1589,Party Supplies and Craft,val,0,0,0,0,0,0,0,0,0,1,0
+r1590,Party Supplies and Craft,val,1,0,0,0,0,0,0,0,0,0,0
+r1591,Party Supplies and Craft,train,1,0,0,0,0,0,0,0,0,0,0
+r1592,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1593,Party Supplies and Craft,train,0,0,0,0,0,0,1,1,0,0,0
+r1594,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1595,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1596,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1597,Party Supplies and Craft,train,0,0,0,0,0,0,0,0,0,1,0
+r1598,Party Supplies and Craft,train,0,0,0,1,0,0,0,0,0,0,0
+r1599,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1600,Party Supplies and Craft,train,0,0,0,0,0,0,1,0,0,0,0
+r1641,Carpentry,train,0,0,0,0,0,1,0,0,0,0,0
+r1642,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1643,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1644,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1645,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1646,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1647,Carpentry,test,0,0,1,1,0,0,0,0,0,0,0
+r1648,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1650,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1651,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1652,Carpentry,train,0,0,0,0,0,1,0,0,0,0,0
+r1653,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1654,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1655,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1656,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1657,Carpentry,test,0,0,0,1,0,0,0,1,0,0,0
+r1658,Carpentry,train,0,1,0,0,0,0,0,0,0,0,0
+r1659,Carpentry,train,1,0,0,0,0,0,0,0,0,1,0
+r1660,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1661,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1662,Carpentry,test,1,0,0,0,0,0,0,0,0,0,0
+r1663,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1664,Carpentry,test,1,0,0,0,0,0,0,1,0,0,0
+r1665,Carpentry,val,1,0,0,0,0,0,0,0,0,0,0
+r1666,Carpentry,val,0,0,0,0,0,0,0,0,0,1,0
+r1667,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1668,Carpentry,train,0,0,1,1,0,0,0,0,0,0,0
+r1669,Carpentry,train,1,0,0,0,0,0,1,0,0,0,0
+r1670,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1671,Carpentry,train,1,0,0,0,0,0,1,0,0,0,0
+r1672,Carpentry,train,0,0,0,1,0,0,0,1,0,0,0
+r1673,Carpentry,train,0,0,1,0,0,0,0,1,0,0,0
+r1674,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1675,Carpentry,train,1,0,0,1,0,0,0,0,0,0,0
+r1676,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1677,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1678,Carpentry,test,0,0,0,0,0,1,0,1,0,0,0
+r1679,Carpentry,test,0,1,0,0,0,1,0,1,0,0,0
+r1680,Carpentry,test,1,0,0,1,0,0,0,0,0,0,0
+r1681,Carpentry,train,0,0,0,0,0,1,0,1,0,0,0
+r1682,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1683,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1684,Carpentry,train,1,0,0,0,0,0,0,1,0,0,0
+r1685,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1686,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1687,Carpentry,test,0,0,0,0,0,0,0,1,0,0,0
+r1688,Carpentry,test,0,1,0,0,0,0,0,0,0,0,0
+r1689,Carpentry,test,0,0,1,1,0,0,0,0,0,0,0
+r1690,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1691,Carpentry,test,0,0,0,1,0,0,1,0,0,0,0
+r1692,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1693,Carpentry,test,0,0,0,1,0,0,0,0,0,1,0
+r1695,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1696,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1697,Carpentry,train,0,0,0,0,0,1,0,1,0,0,0
+r1698,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1699,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1700,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1701,Carpentry,train,0,0,0,0,0,0,0,1,0,0,0
+r1702,Carpentry,val,0,0,0,0,1,0,0,0,0,0,0
+r1703,Carpentry,train,0,1,0,0,0,0,0,0,0,0,0
+r1704,Carpentry,test,1,0,0,0,0,0,0,0,0,0,0
+r1705,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1706,Carpentry,train,0,0,0,0,0,0,0,1,0,0,0
+r1707,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1708,Carpentry,train,1,0,0,1,0,0,0,0,0,0,0
+r1709,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1710,Carpentry,test,1,0,0,0,0,0,0,0,0,0,0
+r1711,Carpentry,test,0,0,1,1,0,0,0,0,0,0,0
+r1712,Carpentry,test,0,1,0,0,0,0,0,0,0,0,0
+r1713,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1714,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1715,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1716,Carpentry,test,1,0,0,0,0,0,0,1,0,0,0
+r1717,Carpentry,val,0,1,0,0,0,0,0,0,0,0,0
+r1718,Carpentry,train,0,1,0,0,0,0,0,0,0,0,0
+r1719,Carpentry,train,1,0,0,1,0,0,0,0,0,0,0
+r1720,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1761,Carpentry,train,0,0,0,0,0,1,0,0,0,0,0
+r1762,Carpentry,test,1,0,0,1,0,0,0,0,0,0,0
+r1763,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1764,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1765,Carpentry,train,1,0,0,0,0,0,0,1,0,0,0
+r1766,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1767,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1768,Carpentry,train,0,0,0,1,0,0,0,0,1,0,0
+r1769,Carpentry,test,0,0,0,1,0,0,0,1,0,0,0
+r1770,Carpentry,test,0,0,0,0,1,0,0,0,0,0,0
+r1771,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1772,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1773,Carpentry,train,0,0,1,1,0,0,0,0,0,0,0
+r1774,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1775,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1776,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1777,Carpentry,val,0,0,0,0,0,0,0,1,0,0,0
+r1778,Carpentry,train,0,1,0,0,0,1,0,0,0,0,0
+r1779,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1780,Carpentry,test,0,1,0,0,1,0,0,1,0,0,0
+r1781,Carpentry,test,0,1,0,0,0,0,0,0,0,0,0
+r1782,Carpentry,test,0,0,0,1,0,0,0,0,0,0,0
+r1783,Carpentry,test,0,0,0,0,1,0,0,0,0,0,0
+r1784,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1785,Carpentry,test,0,0,0,0,0,0,0,0,0,1,0
+r1786,Carpentry,test,0,0,1,1,0,0,0,0,0,0,0
+r1787,Carpentry,test,1,0,0,0,0,0,0,0,0,0,0
+r1788,Carpentry,train,1,0,0,1,0,0,0,0,0,0,0
+r1789,Carpentry,train,0,0,1,1,0,0,0,0,0,0,0
+r1790,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1791,Carpentry,train,1,0,0,1,0,0,0,0,0,0,0
+r1792,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1793,Carpentry,train,0,0,1,1,0,0,0,0,0,0,0
+r1794,Carpentry,train,0,0,1,0,0,0,0,0,0,0,0
+r1795,Carpentry,train,0,0,1,1,0,0,0,0,0,0,0
+r1796,Carpentry,train,0,0,0,0,0,0,0,0,0,1,0
+r1797,Carpentry,train,0,0,0,1,0,0,0,0,0,0,0
+r1798,Carpentry,train,0,0,0,1,0,0,0,1,0,0,0
+r1799,Carpentry,train,1,0,0,0,0,0,0,0,0,0,0
+r1800,Carpentry,train,0,0,0,1,1,0,0,1,0,0,0
+r1841,Other Products,test,0,0,0,1,0,0,0,0,0,0,0
+r1842,Other Products,test,0,0,0,1,0,0,0,0,0,0,0
+r1843,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1844,Other Products,train,0,0,1,1,0,0,0,0,0,0,0
+r1845,Other Products,train,0,0,0,0,0,1,0,0,0,0,0
+r1846,Other Products,train,0,0,0,1,0,1,0,0,0,0,0
+r1847,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1848,Other Products,train,0,1,0,0,0,0,0,0,0,0,0
+r1849,Other Products,train,0,0,0,1,0,0,0,0,0,0,0
+r1850,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1851,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1852,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1853,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1854,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1855,Other Products,train,0,0,0,0,0,1,0,0,0,0,0
+r1856,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1857,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1858,Other Products,train,0,1,1,0,0,0,0,0,0,0,0
+r1859,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1860,Other Products,train,0,1,1,0,0,0,0,0,0,0,0
+r1861,Other Products,train,0,0,1,0,0,0,0,0,0,0,0
+r1862,Other Products,train,0,1,0,0,0,0,0,0,0,0,0
+r1863,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1864,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1865,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1866,Other Products,val,0,1,0,0,0,0,0,0,0,0,0
+r1867,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1868,Other Products,test,0,0,0,0,0,1,0,0,0,0,0
+r1869,Other Products,train,0,0,0,1,0,0,1,0,0,0,0
+r1870,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1871,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1872,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1873,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1874,Other Products,train,0,0,0,0,1,0,0,0,0,0,0
+r1875,Other Products,train,0,0,0,1,0,0,0,0,0,0,0
+r1878,Other Products,train,0,0,0,0,0,1,0,1,0,0,0
+r1879,Other Products,train,0,0,0,0,1,1,0,1,0,0,0
+r1880,Other Products,train,0,1,0,0,0,0,0,1,0,0,0
+r1881,Other Products,test,1,0,0,0,0,0,1,0,0,0,0
+r1882,Other Products,test,1,0,0,0,0,0,0,0,0,0,0
+r1883,Other Products,train,0,1,0,0,0,0,0,0,0,0,0
+r1884,Other Products,train,0,0,1,1,0,0,0,0,0,0,0
+r1885,Other Products,train,0,0,0,0,1,0,0,0,0,0,0
+r1886,Other Products,test,0,0,0,0,0,0,0,1,0,0,0
+r1888,Other Products,train,0,0,0,1,0,0,0,0,0,1,0
+r1889,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1890,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1891,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1892,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1893,Other Products,train,0,0,1,0,0,0,0,0,1,0,0
+r1894,Other Products,train,0,0,0,1,0,0,0,1,0,0,0
+r1895,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1896,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1897,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1898,Other Products,train,0,0,0,0,0,1,0,1,0,0,0
+r1899,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1900,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1901,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1902,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1903,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1904,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1905,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1906,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1907,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1908,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1909,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1910,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1911,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1912,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1913,Other Products,val,0,0,0,0,0,0,0,0,0,1,0
+r1914,Other Products,val,0,0,1,0,0,0,1,0,0,0,0
+r1915,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1916,Other Products,val,0,0,0,0,0,0,0,0,0,1,0
+r1917,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1918,Other Products,train,0,0,0,0,1,0,0,0,0,0,0
+r1919,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1920,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1961,Other Products,test,0,0,0,0,0,0,0,0,0,1,0
+r1962,Other Products,test,0,0,0,0,0,1,0,1,0,0,0
+r1963,Other Products,train,0,0,1,1,0,0,0,0,0,0,0
+r1964,Other Products,train,1,0,0,1,0,0,0,0,0,0,0
+r1965,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1967,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1968,Other Products,train,0,0,0,0,1,0,0,0,0,0,0
+r1969,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1970,Other Products,train,0,1,0,0,0,0,0,0,0,0,0
+r1971,Other Products,train,0,1,0,0,0,0,0,1,0,0,0
+r1972,Other Products,train,1,1,0,0,0,0,0,0,0,0,0
+r1973,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1974,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1975,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1977,Other Products,train,0,0,0,0,0,0,1,0,0,0,0
+r1979,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1980,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1981,Other Products,val,0,0,0,1,0,0,0,0,0,0,0
+r1982,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1983,Other Products,val,0,0,0,0,0,0,0,0,0,1,0
+r1984,Other Products,val,0,0,0,0,0,0,1,0,0,0,0
+r1985,Other Products,val,0,0,0,0,0,0,0,0,0,1,0
+r1986,Other Products,test,0,0,0,0,0,0,0,0,0,1,0
+r1987,Other Products,test,0,0,0,0,0,0,0,0,0,1,0
+r1988,Other Products,train,0,0,0,0,0,1,0,1,0,0,0
+r1989,Other Products,train,0,0,0,0,0,1,0,1,0,0,0
+r1990,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r1991,Other Products,train,0,1,0,0,0,0,0,0,0,0,0
+r1992,Other Products,train,0,0,0,0,0,0,0,1,0,0,0
+r1993,Other Products,train,1,0,0,0,0,0,0,0,0,0,0
+r1994,Other Products,train,1,0,0,0,0,0,1,0,0,0,0
+r1995,Other Products,test,0,0,0,1,0,0,0,0,0,0,0
+r1996,Other Products,test,1,0,0,1,0,0,0,0,0,0,0
+r1997,Other Products,test,1,0,0,1,0,1,0,0,0,0,0
+r1998,Other Products,train,0,0,1,1,0,0,0,0,0,0,0
+r1999,Other Products,train,0,0,0,0,0,0,0,0,0,1,0
+r2000,Other Products,train,0,0,0,0,0,1,0,1,0,0,0
+r2041,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2042,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2043,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2044,Sport,val,0,0,0,1,0,0,0,1,0,0,0
+r2045,Sport,train,1,0,1,1,0,0,0,0,0,0,0
+r2047,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2048,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2049,Sport,train,0,0,0,0,0,0,0,1,0,0,0
+r2050,Sport,train,1,0,0,0,0,0,0,1,0,0,0
+r2051,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2052,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2053,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2054,Sport,test,0,0,1,0,0,0,0,0,0,0,0
+r2055,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2056,Sport,test,0,0,0,0,0,0,0,0,0,1,0
+r2057,Sport,test,0,0,0,0,0,1,0,0,0,0,0
+r2058,Sport,test,0,0,0,0,0,1,0,1,0,0,0
+r2059,Sport,test,1,0,0,0,0,0,0,1,0,0,0
+r2060,Sport,train,0,0,0,0,0,1,0,1,0,0,0
+r2061,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2062,Sport,val,0,0,1,0,0,0,0,1,0,0,0
+r2063,Sport,val,0,0,1,0,0,0,0,0,0,0,0
+r2064,Sport,val,0,0,0,1,0,0,0,0,0,0,0
+r2065,Sport,val,0,0,0,0,0,1,1,0,0,0,0
+r2066,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2067,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2068,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2069,Sport,test,1,0,0,1,0,0,0,0,0,0,0
+r2070,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2071,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2072,Sport,train,1,0,0,1,0,0,0,0,0,0,0
+r2073,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2075,Sport,test,0,0,0,0,0,0,0,0,0,1,0
+r2076,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2077,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2079,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2080,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2081,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2082,Sport,train,0,1,0,0,0,1,0,1,0,0,0
+r2083,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2084,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2085,Sport,train,0,0,0,0,0,1,0,1,0,0,0
+r2086,Sport,test,0,0,0,1,0,0,0,0,0,0,0
+r2087,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2088,Sport,test,0,0,0,0,0,0,0,0,0,1,0
+r2089,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2090,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2091,Sport,train,0,0,0,0,0,1,0,0,0,0,0
+r2092,Sport,test,0,0,0,0,0,1,0,1,0,0,0
+r2093,Sport,test,0,0,1,0,0,0,0,0,0,0,0
+r2094,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2095,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2096,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2097,Sport,test,0,0,0,0,0,0,0,0,0,1,0
+r2098,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2099,Sport,train,0,0,0,0,0,0,0,1,0,0,0
+r2100,Sport,train,0,0,0,1,0,0,0,0,0,1,0
+r2101,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2102,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2103,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2104,Sport,train,0,0,0,0,1,0,0,1,0,0,0
+r2105,Sport,train,0,0,1,1,0,0,0,0,0,0,0
+r2106,Sport,train,0,0,0,1,0,0,0,0,0,1,0
+r2107,Sport,train,0,0,0,0,1,0,0,0,0,0,0
+r2108,Sport,train,0,0,0,0,0,0,0,1,0,0,0
+r2109,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2110,Sport,train,0,0,0,0,0,0,0,1,0,0,0
+r2111,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2112,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2113,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2114,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2115,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2116,Sport,train,0,1,1,0,0,0,0,0,0,0,0
+r2117,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2118,Sport,test,1,0,0,0,0,0,0,0,0,0,0
+r2119,Sport,test,0,0,0,1,0,0,0,0,0,0,0
+r2120,Sport,test,0,0,1,1,0,0,0,0,0,0,0
+r2161,Sport,train,1,0,0,0,0,0,0,1,0,0,0
+r2162,Sport,train,1,0,0,0,0,0,0,1,0,0,0
+r2163,Sport,test,0,0,0,0,0,1,0,1,0,0,0
+r2164,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2165,Sport,train,0,0,0,0,0,1,0,1,0,0,0
+r2166,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2167,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2168,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2169,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2170,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2171,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2172,Sport,train,0,0,1,1,0,0,0,0,0,0,0
+r2173,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2174,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2175,Sport,test,0,0,0,0,0,0,0,1,0,0,0
+r2176,Sport,train,0,1,0,0,0,0,0,1,0,0,0
+r2177,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2178,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2179,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2180,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2181,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2182,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2183,Sport,train,0,0,1,0,0,0,0,0,0,0,0
+r2184,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2185,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2186,Sport,train,0,0,0,0,0,0,0,1,0,0,0
+r2187,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2188,Sport,train,0,0,0,0,1,0,0,0,0,0,0
+r2189,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2190,Sport,val,1,0,0,1,0,0,0,0,0,0,0
+r2191,Sport,train,0,0,0,0,0,0,0,0,0,1,0
+r2192,Sport,test,0,0,0,0,0,1,0,0,0,0,0
+r2193,Sport,train,0,1,0,0,0,0,0,0,0,0,0
+r2194,Sport,train,1,0,0,0,0,0,0,0,0,0,0
+r2195,Sport,train,0,0,1,1,0,0,0,0,0,0,0
+r2196,Sport,train,0,0,0,1,0,0,0,0,0,0,0
+r2200,Sport,train,1,0,0,1,0,0,0,0,0,0,0
+r2651,Electronics,train,0,0,0,0,0,0,0,1,0,0,0
+r2652,Electronics,train,0,0,0,0,0,0,0,1,0,0,0
+r2653,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r2654,Electronics,val,0,0,0,1,0,0,0,0,0,0,0
+r2655,Electronics,val,0,0,0,1,0,0,0,0,0,0,0
+r2656,Electronics,train,0,0,0,0,0,0,0,0,0,1,0
+r2657,Electronics,train,0,0,0,0,0,1,0,0,0,0,0
+r2658,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r2659,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r2660,Electronics,test,0,0,0,1,0,0,1,0,0,0,0
+r2661,Electronics,test,0,0,1,0,0,0,0,0,0,0,0
+r2662,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r2663,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2664,Electronics,train,0,0,0,0,0,0,1,0,0,0,0
+r2665,Electronics,train,1,0,1,0,0,0,0,1,0,0,0
+r2666,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r2667,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2668,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r2669,Electronics,test,0,0,0,1,0,0,0,0,0,0,0
+r2670,Electronics,test,0,0,0,1,0,0,0,0,0,0,0
+r2671,Electronics,test,1,0,0,1,0,0,0,0,0,0,0
+r2672,Electronics,test,0,0,0,1,0,0,0,0,0,0,0
+r2673,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r2674,Electronics,train,0,1,0,0,0,1,0,1,0,0,0
+r2675,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2676,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2677,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r2678,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2679,Electronics,train,0,0,0,0,0,0,0,1,0,0,0
+r2680,Electronics,train,1,0,0,0,0,0,0,1,0,0,0
+r2681,Electronics,train,0,0,0,0,0,0,1,0,0,0,0
+r2682,Electronics,train,0,0,0,0,0,1,0,1,0,0,0
+r2683,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2684,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r2685,Electronics,test,0,0,0,0,0,0,0,0,0,1,0
+r2686,Electronics,test,0,0,0,0,0,1,0,1,0,0,0
+r2687,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r2688,Electronics,test,1,0,0,0,0,0,1,0,0,0,0
+r2689,Electronics,test,1,0,0,0,0,0,0,1,0,0,0
+r2690,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r2691,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2692,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2693,Electronics,train,1,0,0,0,0,0,0,1,0,0,0
+r2694,Electronics,train,0,0,1,1,0,0,0,0,0,0,0
+r2695,Electronics,train,0,0,0,0,0,0,1,0,0,0,0
+r2696,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r2697,Electronics,train,0,0,0,0,0,1,0,1,0,0,0
+r2698,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2699,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r2700,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r2701,Kids and Baby Fashion,test,0,0,0,0,0,0,0,0,0,1,0
+r2702,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2703,Kids and Baby Fashion,train,0,0,0,0,0,1,0,0,0,0,0
+r2704,Kids and Baby Fashion,train,1,0,0,1,0,0,0,0,1,0,0
+r2705,Kids and Baby Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r2706,Kids and Baby Fashion,val,0,1,1,0,0,0,0,0,0,0,0
+r2707,Kids and Baby Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r2708,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2709,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2710,Kids and Baby Fashion,train,0,0,0,0,0,1,0,0,0,0,0
+r2711,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2712,Kids and Baby Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r2713,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2714,Kids and Baby Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r2715,Kids and Baby Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2716,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2717,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2718,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2719,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2720,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2721,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2722,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2723,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2724,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2725,Kids and Baby Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r2726,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2727,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2728,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,1,0,0
+r2729,Kids and Baby Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2730,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2731,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2732,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2733,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r2734,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,1,0,0
+r2735,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2736,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2737,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2738,Kids and Baby Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2739,Kids and Baby Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r2740,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2741,Kids and Baby Fashion,test,0,0,0,0,0,1,0,1,0,0,0
+r2742,Kids and Baby Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2743,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2744,Kids and Baby Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r2745,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2746,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2747,Kids and Baby Fashion,train,1,0,0,0,0,1,0,0,0,0,0
+r2748,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2749,Kids and Baby Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2750,Kids and Baby Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r2751,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2752,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2753,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2754,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2755,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2756,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2757,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2758,Kids and Baby Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r2759,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r2760,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2761,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2762,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2763,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2764,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2765,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2766,Kids and Baby Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2767,Kids and Baby Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r2768,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2769,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2770,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2771,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2772,Kids and Baby Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r2773,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2774,Kids and Baby Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r2775,Kids and Baby Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2776,Kids and Baby Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2777,Kids and Baby Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r2778,Kids and Baby Fashion,test,0,0,0,0,0,0,0,1,0,0,0
+r2779,Kids and Baby Fashion,test,0,0,0,0,0,1,0,1,0,0,0
+r2780,Kids and Baby Fashion,test,0,1,0,0,0,0,0,1,0,0,0
+r2781,Kids and Baby Fashion,test,0,0,0,1,0,1,0,1,0,0,0
+r2782,Kids and Baby Fashion,test,0,0,0,0,0,1,0,1,0,0,0
+r2783,Kids and Baby Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2784,Kids and Baby Fashion,test,0,1,1,0,0,0,0,0,0,0,0
+r2785,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2786,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2787,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2788,Kids and Baby Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2789,Kids and Baby Fashion,test,1,0,1,0,0,0,0,0,0,0,0
+r2790,Kids and Baby Fashion,test,0,0,0,0,0,1,0,1,0,1,0
+r2791,Kids and Baby Fashion,test,0,0,1,1,0,0,0,0,0,0,0
+r2792,Kids and Baby Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2793,Kids and Baby Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r2794,Kids and Baby Fashion,test,0,1,1,0,0,0,0,0,0,0,0
+r2795,Kids and Baby Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2796,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2797,Kids and Baby Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r2798,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2799,Kids and Baby Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2800,Kids and Baby Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2801,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2802,Muslim Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r2803,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r2804,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2805,Muslim Fashion,train,0,0,0,0,1,0,0,0,0,0,0
+r2806,Muslim Fashion,test,0,0,0,0,0,0,0,0,0,1,0
+r2807,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2808,Muslim Fashion,test,0,0,0,0,0,0,0,0,0,1,0
+r2809,Muslim Fashion,test,0,1,0,0,0,0,0,1,0,0,0
+r2810,Muslim Fashion,test,0,1,0,1,0,0,0,0,0,0,0
+r2811,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2812,Muslim Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r2813,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2814,Muslim Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2815,Muslim Fashion,test,0,0,0,0,0,1,0,0,0,0,0
+r2816,Muslim Fashion,test,0,0,0,0,0,1,0,0,0,0,0
+r2817,Muslim Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r2818,Muslim Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r2819,Muslim Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r2820,Muslim Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r2821,Muslim Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r2822,Muslim Fashion,test,0,1,0,0,0,1,0,1,0,0,0
+r2823,Muslim Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r2824,Muslim Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2825,Muslim Fashion,test,0,1,0,0,0,0,0,1,0,0,0
+r2826,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2827,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2828,Muslim Fashion,train,1,0,0,0,0,1,0,0,0,0,0
+r2829,Muslim Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r2830,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2831,Muslim Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r2832,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2833,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2834,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2835,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2836,Muslim Fashion,train,0,0,0,0,0,1,0,0,0,0,0
+r2837,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2838,Muslim Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2839,Muslim Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2840,Muslim Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r2841,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2842,Muslim Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r2843,Muslim Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r2844,Muslim Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r2845,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2846,Muslim Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r2847,Muslim Fashion,train,0,0,0,1,0,0,0,1,0,1,0
+r2848,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2849,Muslim Fashion,train,0,0,0,0,0,1,0,0,0,0,0
+r2850,Muslim Fashion,train,1,0,0,1,0,0,1,0,0,0,0
+r2851,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2852,Muslim Fashion,test,0,0,0,0,0,1,0,1,0,0,0
+r2853,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2854,Muslim Fashion,test,0,0,0,0,0,1,1,0,0,0,0
+r2855,Muslim Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2856,Muslim Fashion,train,0,0,1,1,0,0,0,0,1,0,0
+r2857,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2858,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2859,Muslim Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2860,Muslim Fashion,test,1,0,0,1,0,0,0,0,0,0,0
+r2861,Muslim Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2862,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2863,Muslim Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r2864,Muslim Fashion,test,0,0,0,0,0,0,0,0,0,1,0
+r2865,Muslim Fashion,test,0,0,0,0,0,0,0,0,0,1,0
+r2866,Muslim Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r2867,Muslim Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2868,Muslim Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2869,Muslim Fashion,train,0,0,0,0,1,0,0,0,0,0,0
+r2870,Muslim Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2871,Muslim Fashion,train,0,0,0,1,0,0,0,0,1,1,0
+r2872,Muslim Fashion,train,1,0,1,1,0,0,0,0,0,0,0
+r2873,Muslim Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r2874,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2875,Muslim Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r2876,Muslim Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r2877,Muslim Fashion,val,0,1,1,0,0,0,0,0,0,0,0
+r2878,Muslim Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2879,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2880,Muslim Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r2881,Muslim Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r2882,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2883,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2884,Muslim Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r2885,Muslim Fashion,train,0,1,0,0,0,1,0,1,0,0,0
+r2886,Muslim Fashion,train,0,0,1,0,0,0,0,1,0,0,0
+r2887,Muslim Fashion,train,0,1,0,1,0,0,0,0,0,0,0
+r2888,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2889,Muslim Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r2890,Muslim Fashion,train,1,0,1,0,0,0,1,0,0,0,0
+r2891,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2892,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2893,Muslim Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r2894,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2895,Muslim Fashion,train,1,1,0,0,0,0,0,0,0,0,0
+r2896,Muslim Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r2897,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2898,Muslim Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r2899,Muslim Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r2900,Muslim Fashion,train,0,0,0,1,0,0,1,0,0,0,0
+r3151,Movies and Music,train,0,0,0,0,0,1,0,0,0,0,0
+r3152,Movies and Music,train,0,0,1,0,0,0,0,0,0,0,0
+r3153,Movies and Music,train,0,0,0,0,0,1,0,1,0,0,0
+r3154,Movies and Music,train,0,0,0,0,0,0,0,1,0,0,0
+r3155,Movies and Music,train,0,0,0,0,0,0,0,0,0,0,1
+r3156,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3157,Movies and Music,train,0,0,1,0,0,0,0,0,0,0,0
+r3158,Movies and Music,train,1,0,0,0,0,0,0,1,0,0,0
+r3159,Movies and Music,train,0,0,0,0,0,0,0,0,0,1,0
+r3160,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3161,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3162,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3163,Movies and Music,test,1,0,0,0,0,0,0,0,0,0,0
+r3164,Movies and Music,test,0,0,0,0,0,0,0,0,0,1,0
+r3165,Movies and Music,test,0,0,0,1,0,0,0,0,0,0,0
+r3166,Movies and Music,test,0,0,0,0,0,1,0,1,0,0,0
+r3167,Movies and Music,test,0,0,0,1,0,0,0,0,0,0,0
+r3168,Movies and Music,test,0,0,0,0,0,0,0,0,0,1,0
+r3169,Movies and Music,test,0,0,1,1,0,0,0,0,0,0,0
+r3170,Movies and Music,test,0,0,1,0,0,0,0,0,0,0,0
+r3171,Movies and Music,test,1,0,0,1,0,0,0,0,0,0,0
+r3172,Movies and Music,test,0,0,1,0,0,0,0,0,0,0,0
+r3173,Movies and Music,test,0,0,0,0,0,0,0,0,0,1,0
+r3174,Movies and Music,test,1,0,0,0,0,0,0,0,0,0,0
+r3175,Movies and Music,test,0,0,0,0,0,0,0,0,0,1,0
+r3176,Movies and Music,train,0,0,0,0,0,1,0,1,0,1,0
+r3177,Movies and Music,train,0,1,0,0,0,1,0,0,0,0,0
+r3178,Movies and Music,train,0,0,0,0,0,0,0,0,0,1,0
+r3179,Movies and Music,train,0,0,0,0,0,0,0,1,0,0,0
+r3180,Movies and Music,train,0,0,0,0,0,1,0,0,0,0,0
+r3181,Movies and Music,train,0,1,0,0,0,1,0,0,0,0,0
+r3182,Movies and Music,train,0,1,0,0,0,0,0,0,0,0,0
+r3183,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3184,Movies and Music,test,1,0,0,0,0,0,0,0,0,0,0
+r3185,Movies and Music,test,0,0,0,0,0,0,0,0,0,1,0
+r3186,Movies and Music,test,0,0,0,0,0,0,0,1,0,0,0
+r3187,Movies and Music,test,0,0,0,0,0,1,0,0,0,0,0
+r3188,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3189,Movies and Music,train,0,0,0,0,0,0,0,0,0,1,0
+r3190,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3191,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r3192,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r3193,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3194,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r3195,Movies and Music,train,1,0,0,1,0,0,0,1,0,0,0
+r3196,Movies and Music,test,0,0,0,1,0,0,0,0,0,0,0
+r3197,Movies and Music,test,1,0,0,1,0,0,0,0,0,0,0
+r3198,Movies and Music,test,0,0,0,1,0,0,0,0,0,1,0
+r3199,Movies and Music,test,1,0,0,0,0,0,0,0,0,0,0
+r3200,Movies and Music,test,0,0,0,1,0,0,0,0,0,0,0
+r3201,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3202,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3203,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3204,Gaming,test,1,0,0,0,0,0,0,0,0,0,0
+r3205,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3206,Gaming,test,1,0,0,0,0,0,0,1,0,0,0
+r3207,Gaming,train,0,0,1,0,0,0,0,0,0,0,0
+r3208,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3209,Gaming,test,1,0,0,0,0,0,0,0,0,0,0
+r3210,Gaming,test,1,0,0,1,0,0,0,0,0,0,0
+r3211,Gaming,val,0,0,0,1,0,0,0,1,0,0,0
+r3212,Gaming,train,0,0,0,0,0,0,1,1,0,0,0
+r3213,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3214,Gaming,train,1,0,1,0,0,0,0,0,0,0,0
+r3215,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3216,Gaming,train,0,0,0,0,0,0,1,0,0,0,0
+r3217,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3218,Gaming,train,0,0,1,1,0,0,0,0,0,0,0
+r3219,Gaming,train,1,0,0,0,0,1,0,1,0,0,0
+r3220,Gaming,train,0,0,0,0,0,0,0,0,0,0,1
+r3221,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3222,Gaming,train,0,0,0,1,0,0,0,1,0,0,0
+r3223,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3224,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3225,Gaming,train,0,0,0,1,0,0,0,0,0,1,0
+r3226,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3227,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3228,Gaming,train,0,0,0,1,0,0,0,0,1,0,0
+r3229,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3230,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3231,Gaming,val,1,0,0,0,0,0,0,0,0,0,0
+r3232,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3233,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3234,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3235,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3236,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3237,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3238,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3239,Gaming,train,1,0,0,1,0,0,0,0,0,0,0
+r3240,Gaming,train,1,0,0,1,0,0,0,0,0,0,0
+r3241,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3242,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3243,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3244,Gaming,val,1,0,0,0,0,0,0,1,0,0,0
+r3245,Gaming,val,0,0,0,0,0,1,0,1,0,0,0
+r3246,Gaming,val,0,0,0,0,0,0,0,1,0,0,0
+r3247,Gaming,val,1,0,0,0,0,0,0,0,0,0,0
+r3248,Gaming,val,1,0,0,0,0,0,0,1,0,0,0
+r3249,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3250,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3251,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3252,Gaming,train,1,0,0,1,0,0,0,0,0,0,0
+r3253,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3254,Gaming,val,1,0,0,0,0,0,0,0,0,0,0
+r3255,Gaming,val,1,0,0,1,0,0,0,1,0,0,0
+r3256,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3257,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3258,Gaming,train,0,0,1,0,0,0,0,0,0,0,0
+r3259,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3262,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3263,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3264,Gaming,val,1,0,0,1,0,0,0,0,0,0,0
+r3265,Gaming,val,1,0,0,1,0,0,0,0,0,0,0
+r3266,Gaming,val,1,0,0,0,0,0,0,1,0,0,0
+r3267,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3268,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3269,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3270,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3271,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3272,Gaming,test,1,0,0,0,0,0,0,0,0,0,0
+r3273,Gaming,test,1,0,0,1,0,0,0,0,0,0,0
+r3274,Gaming,test,1,0,0,0,0,0,0,1,0,0,0
+r3275,Gaming,test,1,0,0,0,0,0,0,0,0,0,0
+r3276,Gaming,test,1,0,0,0,0,0,0,0,0,0,0
+r3277,Gaming,test,1,0,0,0,0,0,0,1,0,0,0
+r3278,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3279,Gaming,train,1,0,0,0,0,0,0,1,0,0,0
+r3280,Gaming,train,1,0,1,1,0,0,0,0,0,0,0
+r3281,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3282,Gaming,val,0,1,0,0,0,0,0,1,0,0,0
+r3283,Gaming,val,1,0,0,0,0,0,0,1,0,0,0
+r3284,Gaming,val,1,0,1,1,0,0,0,0,0,0,0
+r3285,Gaming,val,1,0,0,1,0,0,0,0,0,0,0
+r3286,Gaming,val,0,0,1,1,0,0,0,0,0,0,0
+r3287,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3288,Gaming,train,0,0,0,1,0,0,0,0,0,0,0
+r3289,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3290,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3291,Gaming,train,0,0,0,0,0,0,0,1,0,0,0
+r3292,Gaming,train,0,0,1,1,0,0,0,1,0,0,0
+r3293,Gaming,train,0,0,1,0,1,0,0,0,0,0,0
+r3294,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3295,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3296,Gaming,train,0,0,0,1,0,1,0,1,0,0,0
+r3297,Gaming,train,0,0,0,0,0,0,0,0,0,1,0
+r3298,Gaming,train,1,0,1,0,0,0,0,0,0,0,0
+r3299,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3300,Gaming,train,1,0,0,0,0,0,0,0,0,0,0
+r3301,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3302,Phones and Tablets,train,0,0,1,0,0,0,0,0,0,0,0
+r3303,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3304,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3305,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3306,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3307,Phones and Tablets,train,1,0,1,0,0,0,0,0,0,0,0
+r3308,Phones and Tablets,train,0,0,1,1,0,0,0,0,0,0,0
+r3309,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3310,Phones and Tablets,val,0,0,0,0,0,0,0,1,0,0,0
+r3311,Phones and Tablets,train,0,1,0,0,0,1,0,0,0,0,0
+r3312,Phones and Tablets,train,0,0,0,0,0,0,0,1,0,0,0
+r3313,Phones and Tablets,train,1,0,0,0,0,0,0,1,0,0,0
+r3314,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3315,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3316,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3317,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3318,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3319,Phones and Tablets,test,0,0,0,1,0,0,0,1,0,0,0
+r3320,Phones and Tablets,test,0,0,0,1,0,0,0,0,0,0,0
+r3321,Phones and Tablets,test,0,0,0,0,0,0,0,0,0,1,0
+r3322,Phones and Tablets,val,1,0,0,0,0,0,0,0,0,0,0
+r3323,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3324,Phones and Tablets,test,0,0,0,0,0,0,0,1,0,0,0
+r3325,Phones and Tablets,train,1,0,0,0,0,0,0,1,0,0,0
+r3326,Phones and Tablets,train,1,0,0,0,0,0,0,1,0,0,0
+r3327,Phones and Tablets,train,0,0,0,1,0,1,0,0,0,0,0
+r3328,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3329,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3330,Phones and Tablets,train,0,0,0,1,0,0,0,1,0,0,0
+r3331,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3332,Phones and Tablets,train,1,0,0,0,0,0,0,1,0,0,0
+r3333,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3334,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3335,Phones and Tablets,train,0,0,1,0,0,1,0,0,0,0,0
+r3336,Phones and Tablets,train,0,1,0,0,0,1,0,0,0,0,0
+r3337,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3338,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3339,Phones and Tablets,test,0,0,1,0,0,0,0,0,0,0,0
+r3340,Phones and Tablets,test,0,0,1,1,0,0,0,0,0,0,0
+r3341,Phones and Tablets,test,0,0,1,1,0,0,0,0,0,0,0
+r3342,Phones and Tablets,test,1,0,0,0,0,0,0,0,0,0,0
+r3343,Phones and Tablets,test,0,0,0,0,0,1,0,1,0,0,0
+r3344,Phones and Tablets,test,1,0,0,0,0,0,0,0,0,0,0
+r3345,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3346,Phones and Tablets,train,1,0,1,0,0,0,0,1,0,0,0
+r3347,Phones and Tablets,train,1,0,0,1,0,0,0,1,0,0,0
+r3348,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3349,Phones and Tablets,train,0,0,0,0,0,1,1,1,0,0,0
+r3350,Phones and Tablets,train,0,0,0,0,0,1,0,1,0,0,0
+r3351,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3352,Phones and Tablets,train,0,0,0,0,1,0,0,0,0,0,0
+r3353,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3354,Phones and Tablets,train,1,0,0,0,0,0,1,0,0,0,0
+r3355,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3356,Phones and Tablets,train,1,0,0,0,0,0,0,1,0,0,0
+r3357,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3358,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3359,Phones and Tablets,train,0,0,0,0,0,1,0,1,0,0,0
+r3360,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3361,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3362,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3363,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3364,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3365,Phones and Tablets,train,0,0,0,0,0,1,0,0,0,0,0
+r3366,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3367,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3368,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3369,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3370,Phones and Tablets,train,0,1,0,0,0,0,0,0,0,0,0
+r3371,Phones and Tablets,train,0,0,1,0,0,0,0,0,0,0,0
+r3372,Phones and Tablets,train,0,0,0,0,0,0,0,0,0,1,0
+r3373,Phones and Tablets,train,0,1,0,0,0,0,0,0,0,0,0
+r3374,Phones and Tablets,train,0,0,0,0,0,1,0,0,0,0,0
+r3375,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3376,Phones and Tablets,test,0,0,0,0,0,0,0,0,0,1,0
+r3377,Phones and Tablets,test,0,0,0,0,0,1,0,1,0,0,0
+r3378,Phones and Tablets,test,0,0,0,1,0,0,1,1,0,0,0
+r3379,Phones and Tablets,test,0,0,0,0,0,0,0,1,0,0,0
+r3380,Phones and Tablets,test,1,0,0,0,0,0,1,0,0,0,0
+r3381,Phones and Tablets,test,1,0,0,0,0,0,0,1,0,0,0
+r3382,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3383,Phones and Tablets,train,1,0,0,0,0,0,0,0,0,0,0
+r3384,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3385,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,0
+r3386,Phones and Tablets,train,1,0,0,1,0,0,0,0,0,0,0
+r3387,Phones and Tablets,train,0,0,0,1,0,0,0,0,0,0,1
+r3388,Phones and Tablets,val,0,0,0,0,0,1,0,1,0,0,0
+r3389,Phones and Tablets,val,0,0,0,1,0,0,0,0,0,0,0
+r3390,Phones and Tablets,val,1,0,0,0,0,0,0,0,0,0,0
+r3391,Phones and Tablets,val,1,0,0,0,0,0,0,0,0,0,0
+r3392,Phones and Tablets,val,0,0,0,0,0,0,0,1,0,0,0
+r3393,Phones and Tablets,val,1,0,0,0,0,0,0,0,0,0,0
+r3394,Phones and Tablets,val,1,0,0,0,0,0,0,0,0,0,0
+r3395,Phones and Tablets,test,1,0,0,1,0,0,0,0,0,0,0
+r3396,Phones and Tablets,test,0,0,0,0,0,0,0,0,0,1,0
+r3397,Phones and Tablets,test,1,0,0,0,0,0,0,0,0,0,0
+r3398,Phones and Tablets,test,0,0,0,0,0,1,0,0,0,0,0
+r3399,Phones and Tablets,test,1,0,0,1,0,0,0,0,0,0,0
+r3400,Phones and Tablets,test,1,0,0,0,0,0,0,0,0,0,0
+r3561,Camera,train,0,0,0,1,0,1,0,0,1,0,0
+r3651,Beauty,train,1,0,0,0,0,0,0,1,0,0,0
+r3652,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r3653,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3654,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3655,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r3656,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3657,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r3658,Beauty,train,0,1,0,0,0,0,0,1,0,0,0
+r3659,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r3660,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r3661,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3662,Beauty,train,0,0,0,0,0,0,0,1,0,0,0
+r3663,Beauty,test,0,1,0,0,1,0,0,0,0,0,0
+r3664,Beauty,test,1,1,0,0,0,0,0,0,0,0,0
+r3665,Beauty,test,0,0,0,0,0,1,0,0,0,0,0
+r3666,Beauty,test,0,0,0,0,1,0,0,0,0,0,0
+r3667,Beauty,test,0,1,0,0,0,0,0,0,0,0,0
+r3668,Beauty,test,0,0,0,0,0,0,0,1,0,0,0
+r3669,Beauty,test,0,1,0,0,0,0,0,0,0,0,0
+r3670,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3671,Beauty,train,1,0,0,0,0,0,1,0,0,0,0
+r3672,Beauty,train,1,0,0,0,0,0,1,0,0,0,0
+r3673,Beauty,train,0,1,0,0,0,0,0,1,0,0,0
+r3674,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3675,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r3676,Beauty,train,0,0,1,0,0,0,0,0,0,0,0
+r3677,Beauty,train,0,0,1,0,0,0,0,0,0,0,0
+r3678,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3679,Beauty,train,0,0,1,0,0,0,0,1,0,0,0
+r3680,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r3681,Beauty,test,0,0,0,0,0,1,0,1,0,0,0
+r3682,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r3683,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r3684,Beauty,train,0,0,0,0,0,1,0,1,0,0,0
+r3685,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3686,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3687,Beauty,train,1,0,0,0,0,0,1,0,0,0,0
+r3688,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3689,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3690,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r3691,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3692,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r3693,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r3694,Beauty,train,0,0,0,0,0,1,1,0,0,0,0
+r3695,Beauty,train,1,0,0,0,0,0,1,1,0,0,0
+r3696,Beauty,train,0,0,0,0,0,0,1,0,0,0,0
+r3697,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r3698,Beauty,train,0,0,0,0,0,0,0,1,0,0,0
+r3699,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r3700,Beauty,train,0,0,0,0,1,1,0,0,0,0,0
+r3701,Health,train,0,0,1,1,0,0,0,0,0,0,0
+r3702,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3703,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3704,Health,train,0,0,0,0,0,1,0,0,0,0,0
+r3705,Health,val,0,0,0,1,0,0,0,0,0,0,0
+r3706,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3707,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3708,Health,train,0,0,1,1,0,0,0,0,0,0,0
+r3709,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3710,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3711,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3712,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3713,Health,train,0,0,1,1,0,0,0,0,0,0,0
+r3714,Health,train,0,0,0,0,0,1,0,0,0,0,0
+r3715,Health,train,0,1,0,0,0,0,0,1,0,0,0
+r3716,Health,train,1,0,0,0,0,0,1,0,0,0,0
+r3717,Health,train,1,0,0,0,0,0,0,1,0,0,0
+r3718,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3719,Health,train,0,0,0,0,0,1,0,0,0,0,0
+r3720,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3721,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3722,Health,train,0,0,0,0,1,1,0,0,0,0,0
+r3723,Health,train,0,0,0,0,0,1,0,0,0,0,0
+r3724,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3725,Health,train,0,0,0,0,0,0,1,0,0,0,0
+r3726,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3727,Health,train,1,0,0,1,0,0,0,0,0,0,0
+r3728,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3729,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3730,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3731,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3732,Health,train,0,0,0,0,1,0,0,0,0,0,0
+r3733,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3734,Health,train,0,0,0,0,0,0,1,0,0,0,0
+r3735,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3736,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3737,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3738,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3739,Health,train,1,0,0,0,0,1,0,1,0,0,0
+r3740,Health,train,0,1,1,0,0,0,0,0,0,0,0
+r3741,Health,train,1,0,0,0,0,0,1,0,0,0,0
+r3742,Health,train,0,0,0,0,0,0,0,1,0,0,0
+r3743,Health,train,0,0,0,0,0,1,0,0,0,0,0
+r3744,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3745,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3746,Health,val,1,0,0,0,0,0,1,0,0,0,0
+r3747,Health,val,1,0,0,1,0,0,1,1,0,0,0
+r3748,Health,val,1,0,0,0,0,0,0,0,0,0,0
+r3749,Health,val,1,0,0,0,0,0,1,0,0,0,0
+r3750,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3751,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3752,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3753,Health,train,0,0,0,1,0,0,0,0,1,0,0
+r3754,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3755,Health,train,0,0,0,0,0,0,0,1,0,0,0
+r3756,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3757,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3758,Health,train,1,0,0,0,0,0,1,0,0,0,0
+r3759,Health,train,1,0,0,0,0,0,1,0,0,0,0
+r3760,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3761,Health,train,0,1,0,0,0,0,0,0,0,0,0
+r3762,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3763,Health,train,0,0,1,0,0,0,0,0,0,0,0
+r3764,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3765,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3766,Health,train,0,1,0,0,0,0,0,0,0,0,0
+r3767,Health,train,1,0,0,1,0,0,0,0,0,0,0
+r3768,Health,train,0,0,0,1,0,0,0,0,0,0,0
+r3769,Health,val,0,1,1,0,0,0,0,0,0,0,0
+r3770,Health,val,0,1,0,0,0,0,0,0,0,0,0
+r3771,Health,test,0,0,0,0,0,1,0,0,0,0,0
+r3772,Health,test,0,0,0,0,0,1,0,0,0,0,0
+r3773,Health,test,0,0,0,1,0,0,0,0,0,0,0
+r3774,Health,test,0,0,0,0,0,0,0,1,0,0,0
+r3775,Health,test,0,0,0,0,0,0,0,1,0,0,0
+r3776,Health,test,0,0,0,0,0,1,0,1,0,0,0
+r3777,Health,test,0,0,0,0,0,0,1,1,0,0,0
+r3778,Health,train,0,0,1,0,0,0,0,1,0,0,0
+r3779,Health,train,0,0,0,0,1,0,0,0,0,0,0
+r3780,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3781,Health,train,0,0,0,0,1,0,0,0,0,0,0
+r3782,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3783,Health,train,1,0,0,0,0,0,0,1,0,0,0
+r3784,Health,train,1,0,0,0,1,0,0,1,0,0,0
+r3785,Health,train,0,0,1,0,1,0,0,1,0,0,0
+r3786,Health,train,0,0,1,0,0,0,0,0,0,0,0
+r3787,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3788,Health,train,0,0,0,0,1,1,0,1,0,0,0
+r3789,Health,train,0,0,0,0,1,0,0,0,0,0,0
+r3790,Health,train,0,0,1,0,1,0,0,0,0,0,0
+r3791,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3792,Health,train,0,0,0,0,1,0,0,0,0,0,0
+r3793,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3794,Health,train,0,0,0,0,0,0,0,0,0,1,0
+r3795,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3796,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3797,Health,train,1,0,0,0,0,0,0,0,0,0,0
+r3798,Health,train,0,0,0,1,0,0,0,1,0,0,0
+r3799,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3800,Health,train,0,0,0,0,0,1,0,1,0,0,0
+r3801,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3802,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3803,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3804,Household,train,1,0,0,1,0,0,0,0,0,0,0
+r3805,Household,val,0,1,0,0,0,0,0,1,0,0,0
+r3806,Household,val,0,1,0,0,0,0,0,0,0,0,0
+r3807,Household,val,0,0,0,1,0,0,0,0,0,0,0
+r3808,Household,train,0,1,0,0,0,1,0,0,0,0,0
+r3809,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3810,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3811,Household,val,0,0,0,0,1,0,0,0,0,0,0
+r3812,Household,val,1,0,0,0,0,0,0,0,0,0,0
+r3813,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3814,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3815,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3816,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3817,Household,train,1,0,0,1,0,0,0,0,0,0,0
+r3818,Household,train,1,0,0,0,0,1,1,0,0,0,0
+r3819,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3820,Household,test,1,0,0,0,0,0,0,0,0,0,0
+r3821,Household,test,0,0,0,0,0,0,0,1,0,0,0
+r3822,Household,train,0,0,0,0,1,0,0,0,0,0,0
+r3823,Household,train,0,0,0,0,1,0,0,1,0,0,0
+r3824,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3825,Household,train,1,0,0,1,0,0,0,0,0,0,0
+r3826,Household,train,0,1,0,0,0,0,0,0,0,0,0
+r3827,Household,test,1,0,0,0,0,0,0,1,0,0,0
+r3828,Household,train,0,0,0,0,0,0,1,0,0,0,0
+r3829,Household,val,0,1,0,0,0,0,0,0,1,0,0
+r3830,Household,val,0,0,0,0,0,0,0,0,0,1,0
+r3831,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3832,Household,train,0,0,0,0,0,0,1,0,0,0,0
+r3833,Household,train,0,0,0,0,0,0,0,0,0,1,0
+r3834,Household,train,0,0,0,0,0,1,1,0,0,0,0
+r3835,Household,train,1,0,0,0,0,1,0,1,0,0,0
+r3836,Household,train,0,1,0,0,0,0,0,0,0,0,0
+r3837,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3838,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3839,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3840,Household,train,0,0,0,0,0,0,0,0,0,1,0
+r3841,Household,train,1,0,0,0,0,1,0,1,0,0,0
+r3842,Household,train,0,0,1,1,0,0,0,0,0,0,0
+r3843,Household,train,0,0,0,1,1,0,0,0,0,0,0
+r3844,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3845,Household,train,1,0,0,1,0,0,1,0,0,0,0
+r3846,Household,train,1,0,0,0,0,0,0,1,0,0,0
+r3847,Household,train,1,0,0,0,0,0,0,1,0,0,0
+r3848,Household,train,0,0,1,1,0,0,0,0,0,0,0
+r3849,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3850,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3851,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3852,Household,train,0,0,0,0,0,1,0,1,0,0,0
+r3853,Household,train,0,1,0,0,0,0,0,0,0,0,0
+r3854,Household,train,0,0,0,0,0,0,1,0,0,0,0
+r3855,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3856,Household,train,0,0,0,0,0,0,1,0,0,0,0
+r3857,Household,train,1,0,0,0,0,0,0,1,0,0,0
+r3858,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3859,Household,train,0,0,1,0,0,0,0,1,0,0,0
+r3860,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3861,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3862,Household,train,0,0,0,0,0,0,0,0,0,1,0
+r3863,Household,train,0,0,1,0,0,1,0,1,0,0,0
+r3864,Household,train,0,0,0,1,0,0,0,1,0,0,0
+r3865,Household,train,0,0,0,0,0,0,0,0,0,1,0
+r3866,Household,train,0,0,0,0,0,1,0,0,0,0,0
+r3867,Household,train,0,0,1,1,0,0,0,0,0,0,0
+r3868,Household,val,0,0,0,0,0,0,0,0,0,1,0
+r3869,Household,train,0,1,0,1,0,0,0,0,0,0,0
+r3870,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3871,Household,train,1,0,0,0,0,0,1,1,0,0,0
+r3872,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3873,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3874,Household,test,1,0,0,0,0,0,0,0,0,0,0
+r3875,Household,train,1,0,0,0,0,1,1,0,0,0,0
+r3876,Household,train,0,1,0,0,0,0,0,0,0,0,0
+r3877,Household,train,1,0,0,0,0,0,0,1,0,0,0
+r3878,Household,train,1,0,0,0,0,0,0,1,0,0,0
+r3879,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3880,Household,val,1,0,0,0,0,0,0,0,0,0,0
+r3881,Household,val,0,0,0,1,0,0,0,1,0,0,0
+r3882,Household,val,0,0,0,1,0,0,0,1,0,0,0
+r3883,Household,val,0,0,0,0,1,0,0,1,0,0,0
+r3884,Household,val,0,0,0,1,0,0,0,0,0,0,0
+r3885,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3886,Household,train,0,0,0,0,0,0,0,1,0,0,0
+r3887,Household,train,1,0,0,1,0,0,0,0,0,0,0
+r3888,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3889,Household,train,0,0,1,0,0,0,0,1,0,0,0
+r3890,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3891,Household,train,0,0,0,0,0,0,0,0,0,1,0
+r3892,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3893,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3894,Household,test,1,0,0,0,0,0,0,0,0,0,0
+r3895,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3896,Household,train,0,1,0,0,1,0,0,0,0,0,0
+r3897,Household,train,1,0,0,0,0,0,0,0,0,0,0
+r3898,Household,train,1,0,0,0,0,0,1,0,0,0,0
+r3899,Household,train,0,0,0,0,0,1,0,1,0,0,0
+r3900,Household,train,0,0,0,1,0,0,0,0,0,0,0
+r3901,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3902,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3903,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3904,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3905,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3906,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3907,Books,train,0,0,0,0,0,0,1,0,0,0,0
+r3908,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3909,Books,train,0,0,0,0,0,0,1,0,0,0,0
+r3910,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3911,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3912,Books,train,0,0,0,0,0,0,0,1,0,0,0
+r3913,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3914,Books,train,0,0,0,0,0,1,0,1,0,0,0
+r3915,Books,train,0,1,0,0,0,0,0,1,0,0,0
+r3916,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3917,Books,test,0,0,0,0,0,1,0,0,0,0,0
+r3918,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3919,Books,test,0,0,0,1,0,0,0,0,0,0,0
+r3920,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3921,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3922,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3923,Books,test,0,0,0,0,0,1,0,0,0,0,0
+r3924,Books,test,0,0,0,0,0,1,0,0,0,0,0
+r3925,Books,test,1,0,0,0,0,0,0,0,0,0,0
+r3926,Books,test,0,1,0,0,0,0,0,0,0,0,0
+r3927,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3928,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3929,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3930,Books,train,0,0,0,0,1,1,0,1,0,0,0
+r3931,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3932,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3933,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3934,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3935,Books,test,0,0,0,0,0,0,0,1,0,0,0
+r3936,Books,test,0,0,0,0,0,1,0,0,0,0,0
+r3937,Books,test,0,0,0,1,0,0,0,0,0,0,0
+r3938,Books,train,0,0,0,0,0,1,0,1,0,0,0
+r3939,Books,test,0,0,0,1,0,0,0,1,0,0,0
+r3940,Books,test,0,0,0,1,0,0,1,0,0,0,0
+r3941,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3942,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3943,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3944,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3945,Books,train,0,0,0,0,0,0,0,1,0,0,0
+r3946,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3947,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3948,Books,train,0,0,0,0,0,1,0,1,0,0,0
+r3949,Books,val,1,0,0,0,0,0,0,0,0,0,0
+r3950,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3951,Books,test,0,0,0,1,0,0,0,0,0,0,0
+r3952,Books,test,0,0,0,0,0,1,1,0,0,0,0
+r3953,Books,test,0,0,0,0,0,1,0,1,0,0,0
+r3954,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3955,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3956,Books,train,1,0,0,1,0,0,0,0,0,0,0
+r3957,Books,train,0,0,0,0,0,1,0,1,0,0,0
+r3958,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3959,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3960,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3961,Books,val,0,0,0,0,0,1,0,0,0,0,0
+r3962,Books,val,0,0,0,0,0,1,0,0,0,0,0
+r3963,Books,val,0,0,0,1,0,0,0,0,0,0,0
+r3964,Books,train,0,1,0,0,0,0,0,0,0,0,0
+r3965,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3966,Books,train,0,1,0,0,0,0,0,0,0,0,0
+r3968,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3969,Books,val,0,1,0,0,0,0,0,0,0,0,0
+r3970,Books,val,0,0,0,1,0,0,0,0,0,0,0
+r3971,Books,val,1,0,0,0,0,0,1,0,0,0,0
+r3972,Books,val,0,0,0,1,0,0,0,0,0,0,0
+r3973,Books,test,1,0,0,0,0,0,1,0,0,0,0
+r3974,Books,test,1,0,0,0,0,0,0,0,0,0,0
+r3975,Books,test,0,0,0,0,0,0,0,0,0,1,0
+r3976,Books,test,0,0,0,1,0,0,0,0,0,0,0
+r3977,Books,train,0,0,0,0,0,1,1,0,0,0,0
+r3978,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3979,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3980,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3981,Books,train,0,0,0,0,0,0,0,1,0,0,0
+r3982,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3983,Books,train,0,0,0,0,0,0,0,0,0,1,0
+r3984,Books,test,1,0,0,0,0,0,1,0,0,0,0
+r3985,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3986,Books,val,1,0,0,0,0,0,0,0,0,0,0
+r3987,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3988,Books,train,1,0,0,0,0,0,1,0,0,0,0
+r3989,Books,train,0,0,0,0,0,1,0,1,0,0,0
+r3990,Books,train,0,0,0,0,0,1,0,0,0,0,0
+r3991,Books,train,1,0,0,0,0,0,0,1,0,0,0
+r3992,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3993,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3994,Books,train,0,0,0,1,0,0,0,0,0,0,0
+r3995,Books,train,1,0,0,1,0,0,0,0,0,0,0
+r3996,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3997,Books,train,1,0,0,0,0,0,0,0,0,0,0
+r3998,Books,train,1,0,0,1,0,0,1,0,0,0,0
+r3999,Books,test,0,1,0,0,0,0,0,1,0,0,0
+r4000,Books,test,0,0,0,0,0,0,0,0,0,1,0
+r4001,Kitchen,test,1,0,0,0,0,0,1,0,0,0,0
+r4002,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4003,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4004,Kitchen,train,1,0,0,1,0,0,0,0,0,0,0
+r4005,Kitchen,train,0,0,0,0,1,1,0,1,0,0,0
+r4006,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4007,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4008,Kitchen,val,1,0,0,1,0,0,0,0,0,0,0
+r4009,Kitchen,test,1,0,0,0,0,0,0,0,0,0,0
+r4010,Kitchen,test,0,0,0,0,0,0,0,1,0,0,0
+r4011,Kitchen,val,0,0,0,1,0,0,0,0,0,0,0
+r4012,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4013,Kitchen,train,0,0,0,0,0,1,0,0,0,0,0
+r4014,Kitchen,train,0,0,0,0,1,0,0,0,0,0,0
+r4015,Kitchen,train,1,0,0,0,0,0,1,0,0,0,0
+r4016,Kitchen,test,0,0,0,1,0,0,0,0,0,0,0
+r4017,Kitchen,val,0,0,0,0,0,0,1,0,0,0,0
+r4018,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4019,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4020,Kitchen,val,0,1,0,0,0,0,0,0,0,0,0
+r4021,Kitchen,test,0,0,0,0,0,1,0,1,0,0,0
+r4022,Kitchen,test,0,0,0,0,0,1,0,0,0,0,0
+r4023,Kitchen,test,1,0,0,0,0,0,0,0,0,0,0
+r4024,Kitchen,test,1,0,0,1,0,0,0,0,0,0,0
+r4025,Kitchen,test,0,0,0,1,0,0,0,0,0,1,0
+r4026,Kitchen,test,0,0,0,1,0,0,0,0,0,0,0
+r4027,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4028,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4029,Kitchen,train,0,0,1,1,0,0,0,0,0,0,0
+r4030,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4031,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4032,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4034,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4035,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4036,Kitchen,train,0,1,0,0,0,1,0,1,0,0,0
+r4037,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4038,Kitchen,train,1,0,0,0,0,0,1,0,0,0,0
+r4039,Kitchen,test,0,1,1,0,0,0,0,0,0,0,0
+r4040,Kitchen,test,0,0,0,0,0,0,0,0,0,1,0
+r4041,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4042,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4043,Kitchen,test,1,0,0,0,0,0,0,0,0,0,0
+r4044,Kitchen,test,0,0,1,0,0,0,0,0,0,0,0
+r4045,Kitchen,train,0,1,0,0,0,0,0,1,0,0,0
+r4046,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4047,Kitchen,val,0,0,0,0,0,0,0,0,0,1,0
+r4048,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4049,Kitchen,train,0,0,0,0,0,0,1,0,0,0,0
+r4050,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4051,Kitchen,test,1,0,0,0,0,0,0,0,0,0,0
+r4052,Kitchen,test,0,0,0,0,0,0,0,0,0,1,0
+r4053,Kitchen,test,0,0,0,0,0,0,0,0,0,1,0
+r4054,Kitchen,test,1,0,0,0,0,0,0,0,0,0,0
+r4055,Kitchen,test,0,0,0,0,0,0,0,0,0,1,0
+r4056,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4057,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4058,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4059,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4060,Kitchen,train,1,0,0,0,0,0,0,1,0,0,0
+r4061,Kitchen,train,0,0,0,0,0,1,0,0,0,0,0
+r4062,Kitchen,train,0,0,0,0,0,0,0,1,0,0,0
+r4063,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4064,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4065,Kitchen,train,1,0,0,0,0,1,0,1,0,0,0
+r4066,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4067,Kitchen,train,1,0,0,1,0,0,0,0,0,0,0
+r4068,Kitchen,val,0,0,0,1,0,0,0,0,1,0,0
+r4069,Kitchen,val,0,0,0,1,0,0,0,0,0,0,0
+r4070,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4071,Kitchen,train,1,0,0,1,0,0,0,0,0,0,0
+r4072,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4073,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4074,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4075,Kitchen,train,1,0,0,1,0,0,0,0,0,0,0
+r4076,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4077,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4078,Kitchen,train,1,0,0,0,0,0,0,0,0,0,0
+r4079,Kitchen,train,0,0,0,1,0,0,0,0,0,1,0
+r4080,Kitchen,train,1,0,0,0,0,0,0,1,0,0,0
+r4081,Kitchen,train,1,0,0,0,0,0,0,1,0,0,0
+r4082,Kitchen,val,1,0,0,0,0,0,1,0,0,0,0
+r4083,Kitchen,val,0,0,0,0,0,0,0,0,0,1,0
+r4084,Kitchen,val,0,0,0,1,0,0,0,0,0,1,0
+r4085,Kitchen,val,1,0,0,0,0,0,1,0,0,0,0
+r4086,Kitchen,train,0,0,1,0,0,0,0,0,0,0,0
+r4087,Kitchen,train,0,0,0,1,0,0,0,0,1,0,0
+r4088,Kitchen,train,0,0,0,0,0,1,0,0,0,0,0
+r4089,Kitchen,train,0,0,0,0,0,1,0,1,0,0,0
+r4090,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4091,Kitchen,train,0,0,0,1,0,0,0,1,1,0,0
+r4092,Kitchen,train,1,0,0,1,0,0,0,0,0,0,0
+r4093,Kitchen,train,0,0,0,0,0,0,0,1,0,0,0
+r4094,Kitchen,train,0,0,0,0,0,0,0,0,0,1,0
+r4095,Kitchen,train,0,1,0,0,0,0,0,0,0,0,0
+r4096,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4097,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4098,Kitchen,train,0,0,1,0,0,0,0,0,0,0,0
+r4099,Kitchen,train,0,0,0,1,0,0,0,0,0,0,0
+r4100,Kitchen,train,0,1,0,0,0,0,0,0,0,0,0
+r4101,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4102,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r4103,Electronics,train,0,0,0,0,0,0,0,0,0,1,0
+r4104,Electronics,train,1,0,0,0,0,0,0,1,0,0,0
+r4105,Electronics,train,1,0,0,1,0,0,0,1,0,0,0
+r4106,Electronics,train,1,0,0,1,0,0,0,1,0,0,0
+r4107,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4108,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4109,Electronics,train,0,0,0,0,0,0,0,0,0,0,1
+r4110,Electronics,train,0,1,0,0,0,0,0,0,0,0,0
+r4111,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r4112,Electronics,train,0,0,0,1,0,1,1,0,0,0,0
+r4113,Electronics,test,1,0,1,0,0,0,0,0,0,0,0
+r4114,Electronics,test,0,0,0,0,0,0,0,0,0,1,0
+r4115,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4116,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r4117,Electronics,train,0,0,0,0,0,0,0,0,0,1,0
+r4118,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r4119,Electronics,val,0,0,0,0,0,0,0,0,0,1,0
+r4120,Electronics,test,0,0,1,0,0,0,0,0,0,0,0
+r4121,Electronics,train,0,0,0,0,0,1,0,0,1,0,0
+r4122,Electronics,test,0,0,0,1,0,0,0,1,0,0,0
+r4123,Electronics,test,0,0,0,0,0,0,0,1,0,0,0
+r4124,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r4125,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r4126,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4127,Electronics,test,0,0,0,1,0,0,0,0,0,0,0
+r4128,Electronics,val,0,1,0,0,0,0,0,0,0,0,0
+r4129,Electronics,train,0,1,0,0,0,1,0,0,0,0,0
+r4130,Electronics,test,0,0,0,0,0,0,0,0,0,1,0
+r4131,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4132,Electronics,test,0,0,1,0,0,0,0,1,0,0,0
+r4133,Electronics,test,1,0,0,0,0,0,0,0,0,0,0
+r4134,Electronics,train,0,0,0,0,0,1,0,1,0,0,0
+r4135,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4136,Electronics,train,1,0,0,1,0,0,0,0,0,0,0
+r4137,Electronics,train,0,1,0,0,0,0,0,1,0,0,0
+r4138,Electronics,val,0,0,0,1,0,0,0,0,0,0,0
+r4139,Electronics,train,0,0,0,0,0,0,0,1,0,0,0
+r4140,Electronics,train,0,0,0,0,0,0,0,0,0,1,0
+r4141,Electronics,val,1,0,0,1,0,0,0,1,0,0,0
+r4142,Electronics,test,1,0,0,0,0,1,0,1,0,0,0
+r4143,Electronics,train,0,0,0,0,0,1,0,1,0,0,0
+r4144,Electronics,test,1,0,0,0,0,0,0,1,0,0,0
+r4146,Electronics,train,1,0,0,0,0,0,0,1,0,0,0
+r4147,Electronics,train,0,0,0,0,0,1,1,0,0,0,0
+r4148,Electronics,train,0,0,0,1,0,0,0,0,0,0,0
+r4149,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4150,Electronics,train,1,0,0,0,0,0,0,0,0,0,0
+r4401,Men's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4402,Men's Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r4403,Men's Fashion,test,1,0,0,1,0,0,0,0,0,0,0
+r4404,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4405,Men's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4406,Men's Fashion,train,1,0,0,0,0,0,1,0,0,0,0
+r4407,Men's Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r4408,Men's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4409,Men's Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r4410,Men's Fashion,val,0,0,0,0,0,0,0,1,0,0,0
+r4411,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4412,Men's Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r4413,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4414,Men's Fashion,train,0,0,0,1,0,0,0,1,0,0,0
+r4415,Men's Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r4416,Men's Fashion,test,1,0,0,0,0,0,0,0,0,0,0
+r4417,Men's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4418,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4419,Men's Fashion,val,0,0,1,1,0,0,0,0,0,0,0
+r4420,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4421,Men's Fashion,train,0,0,0,0,0,1,1,0,0,0,0
+r4422,Men's Fashion,val,1,0,0,0,0,0,0,0,0,0,0
+r4423,Men's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4424,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4425,Men's Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r4426,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4427,Men's Fashion,test,1,0,0,1,0,0,0,0,0,0,0
+r4428,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4429,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4430,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4431,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4432,Men's Fashion,train,0,1,1,0,0,0,0,1,0,0,0
+r4433,Men's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4434,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4435,Men's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4436,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4437,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4438,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4439,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4440,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4441,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4442,Men's Fashion,train,0,0,1,0,0,0,0,1,0,0,0
+r4443,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4444,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4445,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4446,Men's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4447,Men's Fashion,train,0,1,0,1,0,0,0,0,0,0,0
+r4448,Men's Fashion,test,0,1,0,0,1,0,0,1,0,0,0
+r4449,Men's Fashion,test,0,0,0,0,0,0,0,1,0,0,0
+r4450,Men's Fashion,val,1,0,0,1,0,0,0,0,0,0,0
+r4451,Men's Fashion,test,1,0,0,0,0,0,0,0,0,0,0
+r4452,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4453,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4454,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4455,Men's Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r4456,Men's Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r4457,Men's Fashion,val,0,0,1,1,0,0,0,0,0,0,0
+r4458,Men's Fashion,val,0,1,0,0,0,0,0,0,0,0,0
+r4459,Men's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4460,Men's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4461,Men's Fashion,test,0,0,0,1,0,0,0,1,0,0,0
+r4462,Men's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4463,Men's Fashion,val,1,0,1,0,0,0,0,0,0,0,0
+r4464,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4465,Men's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4466,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4467,Men's Fashion,test,0,0,0,0,0,1,0,1,0,0,0
+r4468,Men's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4469,Men's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4470,Men's Fashion,train,0,1,0,1,0,0,0,0,0,0,0
+r4471,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4472,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4473,Men's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4474,Men's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4475,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4476,Men's Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r4477,Men's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4478,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4479,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4480,Men's Fashion,train,0,0,0,0,0,1,0,0,0,0,0
+r4481,Men's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4482,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4483,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4484,Men's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4485,Men's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4486,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4487,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4488,Men's Fashion,test,0,0,0,0,0,0,1,0,0,0,0
+r4489,Men's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4490,Men's Fashion,train,0,1,0,0,0,0,0,1,0,0,0
+r4491,Men's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4492,Men's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4493,Men's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4494,Men's Fashion,test,0,0,1,1,0,0,0,0,0,0,0
+r4495,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4496,Men's Fashion,test,1,0,0,1,0,0,0,0,0,0,0
+r4497,Men's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4498,Men's Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r4499,Men's Fashion,train,0,0,0,1,0,0,1,0,0,0,0
+r4500,Men's Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r4501,Women's Fashion,train,0,0,0,1,0,0,0,0,1,0,0
+r4502,Women's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4503,Women's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4504,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4505,Women's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4506,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4507,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4508,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4509,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4510,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4511,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4512,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4513,Women's Fashion,train,0,0,0,0,1,0,0,1,0,0,0
+r4514,Women's Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r4515,Women's Fashion,train,0,1,0,0,0,1,0,1,0,0,0
+r4516,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4517,Women's Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r4518,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4519,Women's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4520,Women's Fashion,val,1,0,0,0,0,0,0,0,0,0,0
+r4521,Women's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4522,Women's Fashion,val,1,0,1,1,0,0,0,0,0,0,0
+r4523,Women's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4524,Women's Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r4525,Women's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4526,Women's Fashion,test,0,1,0,0,0,0,0,0,0,0,0
+r4527,Women's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4528,Women's Fashion,test,0,0,0,1,0,0,0,0,0,0,0
+r4529,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4530,Women's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4531,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4532,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4533,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4534,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4535,Women's Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r4536,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4537,Women's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4538,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4539,Women's Fashion,val,0,0,0,0,0,0,0,0,0,1,0
+r4540,Women's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4541,Women's Fashion,train,1,0,0,0,0,0,0,1,0,0,0
+r4542,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4543,Women's Fashion,val,0,1,0,1,0,0,0,1,0,0,0
+r4544,Women's Fashion,test,1,0,0,0,0,0,1,0,0,0,0
+r4545,Women's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4546,Women's Fashion,train,1,0,0,0,0,0,0,0,0,0,0
+r4547,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4548,Women's Fashion,train,1,0,0,1,0,0,0,0,0,0,0
+r4549,Women's Fashion,val,0,0,0,1,0,0,0,0,1,0,0
+r4550,Women's Fashion,val,0,0,0,1,0,0,0,0,0,0,0
+r4551,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4552,Women's Fashion,train,0,1,0,1,0,0,0,0,0,0,0
+r4553,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4554,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4555,Women's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4556,Women's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4557,Women's Fashion,train,1,0,0,1,0,0,0,1,0,0,0
+r4558,Women's Fashion,train,0,0,1,0,0,0,0,0,1,0,0
+r4559,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4560,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4561,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4562,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4563,Women's Fashion,train,0,1,0,1,0,0,0,0,0,0,0
+r4564,Women's Fashion,train,0,0,0,0,0,1,0,1,0,0,0
+r4565,Women's Fashion,train,0,1,0,0,1,0,0,0,0,0,0
+r4566,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4567,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4568,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4569,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4570,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4571,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4572,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4573,Women's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4574,Women's Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r4575,Women's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4576,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4577,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4578,Women's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4579,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4580,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4581,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4582,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4583,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4584,Women's Fashion,train,0,0,1,1,0,0,0,0,0,0,0
+r4585,Women's Fashion,test,0,0,1,0,0,0,0,0,0,0,0
+r4586,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4587,Women's Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r4588,Women's Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r4589,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4590,Women's Fashion,train,0,0,0,1,0,0,0,0,1,0,0
+r4591,Women's Fashion,train,0,0,0,1,1,0,0,0,0,0,0
+r4592,Women's Fashion,train,0,1,1,0,0,0,0,0,0,0,0
+r4593,Women's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4594,Women's Fashion,train,0,1,0,0,0,0,0,0,0,0,0
+r4595,Women's Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r4596,Women's Fashion,train,0,0,0,0,0,0,0,0,0,1,0
+r4597,Women's Fashion,train,0,0,0,0,0,0,0,1,0,0,0
+r4598,Women's Fashion,train,0,0,1,0,0,0,0,0,0,0,0
+r4599,Women's Fashion,train,0,0,0,1,0,0,0,0,0,0,0
+r4600,Women's Fashion,train,0,0,0,1,0,0,0,0,0,1,0
+r4601,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4602,Movies and Music,train,0,0,0,0,0,0,0,0,0,1,0
+r4603,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4604,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4605,Movies and Music,train,1,0,0,1,0,0,0,0,0,0,0
+r4606,Movies and Music,test,1,0,0,0,0,0,0,0,0,0,0
+r4607,Movies and Music,test,1,0,0,1,0,0,0,0,0,0,0
+r4608,Movies and Music,train,0,0,0,1,0,0,0,0,0,1,0
+r4609,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r4610,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r4611,Movies and Music,train,0,0,0,0,0,1,0,1,0,0,0
+r4612,Movies and Music,train,1,0,0,1,0,0,0,0,0,0,0
+r4613,Movies and Music,train,1,0,0,0,0,0,1,0,0,0,0
+r4614,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r4615,Movies and Music,test,0,0,0,1,0,0,0,0,0,0,0
+r4616,Movies and Music,test,0,0,0,1,0,0,1,0,0,0,0
+r4617,Movies and Music,train,0,0,1,0,0,1,0,0,0,0,0
+r4618,Movies and Music,test,1,0,0,0,0,0,1,0,0,0,0
+r4619,Movies and Music,test,0,0,0,0,0,1,0,1,0,0,0
+r4620,Movies and Music,test,0,0,0,0,0,0,0,1,0,0,0
+r4621,Movies and Music,test,0,0,0,0,0,0,0,1,0,0,0
+r4622,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4623,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4624,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4625,Movies and Music,train,0,0,1,0,0,0,0,0,0,0,0
+r4626,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r4627,Movies and Music,train,0,1,0,0,0,0,0,0,0,0,0
+r4628,Movies and Music,train,0,0,0,0,0,0,0,1,0,0,0
+r4629,Movies and Music,train,0,0,0,0,0,1,0,1,0,1,0
+r4630,Movies and Music,train,0,0,0,0,0,1,0,1,0,0,0
+r4631,Movies and Music,train,0,0,0,1,0,0,0,1,0,0,0
+r4632,Movies and Music,val,1,0,0,0,0,0,0,0,0,0,0
+r4633,Movies and Music,val,0,0,0,0,0,0,0,0,0,1,0
+r4634,Movies and Music,val,1,0,0,0,0,0,0,0,0,0,0
+r4635,Movies and Music,val,1,0,0,0,0,0,0,0,0,0,0
+r4636,Movies and Music,val,0,0,0,0,0,0,0,0,0,1,0
+r4637,Movies and Music,val,1,0,0,0,0,0,0,0,0,0,0
+r4638,Movies and Music,val,1,0,0,0,0,0,0,0,0,0,0
+r4639,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4640,Movies and Music,train,0,0,0,1,0,0,0,0,0,1,0
+r4641,Movies and Music,train,0,0,0,1,0,0,0,0,0,1,0
+r4642,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4643,Movies and Music,train,0,1,0,0,0,0,0,0,0,0,0
+r4644,Movies and Music,train,0,0,0,0,0,0,0,1,0,0,0
+r4645,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4646,Movies and Music,train,0,0,0,1,0,0,0,0,0,0,0
+r4647,Movies and Music,train,0,0,1,0,0,0,0,0,0,0,0
+r4648,Movies and Music,train,0,0,0,0,0,0,0,0,0,1,0
+r4649,Movies and Music,train,0,0,0,0,0,1,0,0,0,0,0
+r4650,Movies and Music,train,1,0,0,0,0,0,0,0,0,0,0
+r4901,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4902,Mother and Baby,train,0,1,0,0,0,0,0,0,0,0,0
+r4903,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,0
+r4904,Mother and Baby,train,0,0,0,0,0,1,0,0,0,0,0
+r4905,Mother and Baby,train,0,0,0,0,0,1,0,0,0,0,0
+r4906,Mother and Baby,train,1,0,0,0,0,1,1,0,0,0,0
+r4907,Mother and Baby,train,1,0,0,0,0,0,1,0,0,0,0
+r4908,Mother and Baby,test,0,0,0,1,0,0,0,0,0,0,0
+r4909,Mother and Baby,test,0,0,0,1,0,0,0,0,0,0,0
+r4910,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r4912,Mother and Baby,train,1,0,0,0,0,1,1,0,0,0,0
+r4913,Mother and Baby,test,0,0,0,1,0,0,0,0,0,0,0
+r4914,Mother and Baby,test,0,0,0,1,0,0,0,0,0,0,0
+r4915,Mother and Baby,test,0,0,0,1,0,0,0,0,1,0,0
+r4916,Mother and Baby,test,1,0,0,0,0,0,1,0,0,0,0
+r4917,Mother and Baby,test,0,0,0,0,1,1,0,0,0,0,0
+r4918,Mother and Baby,test,0,0,0,0,1,0,0,1,0,0,0
+r4919,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4920,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4921,Mother and Baby,test,1,0,0,0,0,0,0,0,0,0,0
+r4922,Mother and Baby,test,0,0,0,0,0,0,0,1,0,0,0
+r4923,Mother and Baby,test,1,0,0,1,0,0,1,0,0,0,0
+r4924,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4925,Mother and Baby,test,1,0,0,0,0,0,1,0,0,0,0
+r4926,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4927,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4928,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4929,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4930,Mother and Baby,train,1,0,0,0,0,0,0,0,0,0,0
+r4931,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,1
+r4932,Mother and Baby,train,0,0,0,0,0,1,1,0,0,0,0
+r4933,Mother and Baby,train,0,1,0,0,0,0,0,0,0,0,0
+r4934,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4935,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4936,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4937,Mother and Baby,train,0,0,0,0,1,0,0,1,0,0,0
+r4938,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,0
+r4939,Mother and Baby,train,0,0,1,0,0,0,0,0,0,0,0
+r4940,Mother and Baby,train,0,0,0,0,1,0,0,0,0,0,0
+r4941,Mother and Baby,train,0,1,0,0,1,0,0,0,0,0,0
+r4942,Mother and Baby,train,0,1,0,0,0,0,0,0,0,0,0
+r4943,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4944,Mother and Baby,train,0,0,0,1,0,1,0,0,0,0,0
+r4945,Mother and Baby,train,1,0,0,0,0,0,0,0,0,0,0
+r4946,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4947,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4948,Mother and Baby,train,0,0,0,1,0,0,0,1,0,0,0
+r4949,Mother and Baby,train,0,0,0,1,0,1,0,0,0,0,0
+r4950,Mother and Baby,test,0,0,0,0,0,0,0,0,0,1,0
+r4951,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4952,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4953,Mother and Baby,train,0,0,0,0,1,0,0,1,0,0,0
+r4954,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4955,Mother and Baby,train,1,0,0,0,1,0,0,1,0,0,0
+r4956,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,0
+r4957,Mother and Baby,train,0,0,0,0,1,0,0,0,0,0,0
+r4958,Mother and Baby,train,0,0,1,0,0,0,0,1,0,0,0
+r4959,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,0
+r4960,Mother and Baby,train,0,0,0,0,0,0,0,1,0,0,0
+r4961,Mother and Baby,train,0,0,0,0,1,0,0,0,0,0,0
+r4962,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4963,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4964,Mother and Baby,val,1,0,0,0,0,0,1,0,0,0,0
+r4965,Mother and Baby,train,0,1,0,0,0,0,0,0,0,0,0
+r4966,Mother and Baby,train,0,1,0,0,0,0,0,0,0,0,0
+r4967,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r4968,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4969,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r4970,Mother and Baby,train,0,0,0,0,0,1,0,1,0,0,0
+r4971,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r4972,Mother and Baby,train,0,0,0,0,0,1,0,0,0,0,0
+r4973,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4974,Mother and Baby,train,0,1,0,1,0,1,1,1,0,0,0
+r4975,Mother and Baby,train,0,0,0,0,0,1,0,0,0,0,0
+r4976,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4977,Mother and Baby,train,1,0,0,0,0,0,0,0,0,0,0
+r4978,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r4979,Mother and Baby,train,0,0,0,0,0,1,0,0,0,0,0
+r4980,Mother and Baby,train,0,0,0,0,0,1,1,0,0,0,0
+r4981,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4982,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4983,Mother and Baby,train,1,0,1,0,0,0,0,1,0,0,0
+r4984,Mother and Baby,train,1,0,0,0,0,0,1,0,0,0,0
+r4985,Mother and Baby,val,0,0,0,1,0,0,1,0,0,0,0
+r4986,Mother and Baby,val,0,0,0,0,0,0,0,0,0,1,0
+r4987,Mother and Baby,val,0,1,0,0,0,0,0,1,0,0,0
+r4988,Mother and Baby,val,0,0,0,0,0,0,0,0,0,1,0
+r4989,Mother and Baby,val,0,1,1,0,0,0,0,0,0,0,0
+r4990,Mother and Baby,val,1,0,0,0,0,0,0,0,0,0,0
+r4991,Mother and Baby,val,0,0,0,0,0,0,0,1,0,0,0
+r4992,Mother and Baby,val,1,0,0,0,0,0,0,0,0,0,0
+r4993,Mother and Baby,train,1,0,0,0,0,1,0,1,0,0,0
+r4994,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4995,Mother and Baby,train,0,0,0,1,0,0,0,0,0,0,0
+r4996,Mother and Baby,train,0,0,0,0,0,0,0,0,0,1,0
+r4997,Mother and Baby,train,1,0,1,0,0,0,0,0,0,0,0
+r4998,Mother and Baby,train,1,0,0,0,0,0,1,0,0,0,0
+r4999,Mother and Baby,train,0,0,0,0,0,1,1,1,0,0,0
+r5000,Mother and Baby,train,0,0,0,0,0,0,1,0,0,0,0
+r5001,Camera,test,1,0,0,0,0,0,0,1,0,0,0
+r5002,Camera,test,1,0,0,0,0,0,0,1,0,0,0
+r5003,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5004,Camera,test,1,0,0,0,0,0,0,1,0,0,0
+r5005,Camera,test,1,0,0,0,0,0,0,0,0,0,0
+r5006,Camera,test,0,0,0,1,0,0,0,0,0,0,0
+r5007,Camera,train,0,0,0,0,0,1,0,1,0,0,0
+r5008,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5009,Camera,test,1,0,0,0,0,0,0,0,0,0,0
+r5010,Camera,test,0,0,1,0,0,0,0,0,0,0,0
+r5011,Camera,test,1,0,0,0,0,0,1,0,0,0,0
+r5012,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5013,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5014,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5015,Camera,train,0,0,0,0,0,0,1,0,0,0,0
+r5016,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5017,Camera,test,1,0,1,0,0,0,0,0,0,0,0
+r5018,Camera,train,1,0,0,0,0,0,1,0,0,0,0
+r5019,Camera,val,1,0,0,0,0,0,1,0,0,0,0
+r5020,Camera,train,1,0,0,0,0,0,1,0,0,0,0
+r5021,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5022,Camera,train,1,0,0,0,0,0,0,1,0,0,0
+r5023,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5024,Camera,train,1,0,0,0,1,0,0,1,0,0,0
+r5025,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5026,Camera,train,1,0,0,1,0,0,0,1,0,0,0
+r5027,Camera,train,1,0,0,1,0,0,0,0,0,0,0
+r5028,Camera,train,0,0,0,1,0,0,0,0,1,0,0
+r5029,Camera,train,1,0,0,1,0,1,0,0,0,0,0
+r5030,Camera,train,0,0,1,1,0,0,0,0,1,0,0
+r5031,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5032,Camera,train,0,0,0,0,0,0,0,0,0,0,1
+r5033,Camera,test,0,0,0,1,0,0,0,0,0,0,0
+r5034,Camera,train,0,0,0,0,0,0,1,0,0,0,0
+r5035,Camera,train,1,0,0,1,0,0,0,0,0,0,0
+r5036,Camera,train,0,1,0,0,0,0,0,1,0,0,0
+r5037,Camera,train,0,1,0,0,0,0,0,0,0,0,0
+r5038,Camera,train,0,1,0,1,0,0,0,0,0,0,0
+r5039,Camera,train,0,0,1,1,0,0,0,0,0,0,0
+r5040,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5041,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5042,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5043,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5044,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5045,Camera,test,0,0,0,1,0,0,0,0,0,0,0
+r5046,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5047,Camera,train,0,0,1,1,0,0,0,0,0,0,0
+r5048,Camera,test,0,0,0,1,0,0,0,0,0,0,0
+r5049,Camera,train,1,0,1,0,0,0,0,0,0,0,0
+r5050,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5051,Camera,train,0,0,0,1,0,0,0,1,0,0,0
+r5052,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5053,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5054,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5055,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5056,Camera,train,1,0,0,0,0,0,0,1,0,0,0
+r5057,Camera,train,1,0,0,0,0,0,0,1,0,0,0
+r5058,Camera,train,0,0,0,0,1,0,0,0,0,0,0
+r5059,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5060,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5061,Camera,train,1,0,0,0,0,0,1,0,0,0,0
+r5062,Camera,train,0,0,0,0,0,1,0,1,0,0,0
+r5063,Camera,train,1,0,0,0,0,0,1,0,0,0,0
+r5064,Camera,train,1,0,0,0,0,0,1,0,0,0,0
+r5065,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5066,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5067,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5068,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5069,Camera,train,1,0,0,0,0,0,0,1,0,0,0
+r5070,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5071,Camera,train,1,0,0,1,0,0,0,0,0,0,0
+r5072,Camera,train,0,0,1,0,0,0,0,0,0,0,0
+r5073,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5074,Camera,train,1,0,1,0,0,0,0,0,0,0,0
+r5075,Camera,train,0,0,0,0,0,1,0,0,0,0,0
+r5076,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5077,Camera,test,1,0,0,0,0,0,0,0,0,0,0
+r5078,Camera,test,1,0,0,0,0,0,0,0,0,0,0
+r5079,Camera,train,1,0,0,1,0,0,0,0,0,0,0
+r5080,Camera,train,1,0,0,1,0,0,0,0,0,0,0
+r5081,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5082,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5083,Camera,train,1,0,0,0,0,1,1,0,0,0,0
+r5084,Camera,train,0,1,0,0,1,0,0,0,0,0,0
+r5085,Camera,train,1,0,1,0,0,0,0,0,0,0,0
+r5086,Camera,test,1,0,0,0,0,0,0,0,0,0,0
+r5087,Camera,val,0,0,0,1,0,0,0,0,0,0,0
+r5088,Camera,val,1,0,0,0,0,0,0,0,0,0,0
+r5089,Camera,train,0,0,0,1,0,0,0,1,0,0,0
+r5090,Camera,val,1,0,0,0,0,0,0,0,0,0,0
+r5091,Camera,val,1,0,0,0,0,1,0,0,0,0,0
+r5092,Camera,val,1,0,0,1,0,0,0,0,0,0,0
+r5093,Camera,val,0,0,0,0,0,1,0,0,0,0,0
+r5094,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5095,Camera,train,0,0,0,0,0,1,0,0,0,0,0
+r5096,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5097,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5098,Camera,train,0,0,0,1,0,0,0,0,0,0,0
+r5099,Camera,train,0,0,0,0,0,0,0,0,0,1,0
+r5100,Camera,train,1,0,0,0,0,0,0,0,0,0,0
+r5101,Beauty,train,0,0,0,0,0,1,0,0,0,0,0
+r5102,Beauty,train,0,0,0,0,0,0,1,0,0,0,0
+r5103,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5104,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r5105,Beauty,train,0,0,0,0,1,1,0,1,0,0,0
+r5106,Beauty,train,0,1,1,0,0,0,0,0,0,0,0
+r5107,Beauty,val,0,0,0,0,0,0,0,1,0,0,0
+r5108,Beauty,train,0,1,0,0,0,0,0,1,0,0,0
+r5109,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5110,Beauty,val,0,1,0,0,1,0,0,0,0,0,0
+r5111,Beauty,test,0,1,0,0,0,0,0,0,0,0,0
+r5112,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5113,Beauty,train,0,1,0,0,0,1,0,0,0,0,0
+r5114,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5115,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r5116,Beauty,train,0,1,0,0,0,0,0,1,0,0,0
+r5117,Beauty,train,0,0,0,0,0,0,1,0,0,0,0
+r5118,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5119,Beauty,train,0,0,0,0,0,0,0,1,0,0,0
+r5120,Beauty,train,1,0,0,0,0,0,0,1,0,0,0
+r5121,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5122,Beauty,train,0,1,0,0,1,0,0,0,0,0,0
+r5123,Beauty,train,1,0,0,0,0,0,0,0,0,0,0
+r5124,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r5125,Beauty,train,0,0,0,0,1,0,0,0,0,0,0
+r5126,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5127,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5128,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5129,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5130,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5131,Beauty,train,1,0,0,0,0,0,1,1,0,0,0
+r5132,Beauty,train,0,1,1,0,0,0,0,0,0,0,0
+r5133,Beauty,test,0,1,0,0,1,0,0,1,0,0,0
+r5134,Beauty,train,0,1,0,0,0,0,0,0,0,0,0
+r5135,Beauty,test,0,0,1,0,0,0,0,0,0,0,0
+r5136,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5137,Beauty,train,0,0,0,1,0,0,0,0,0,0,0
+r5138,Beauty,test,0,1,0,0,0,0,0,1,0,0,0
+r5139,Beauty,val,0,0,0,0,0,0,0,0,0,1,0
+r5140,Beauty,val,0,0,1,0,0,0,0,0,0,0,0
+r5141,Beauty,val,0,0,0,1,0,0,0,0,0,0,0
+r5142,Beauty,val,0,0,0,0,0,1,0,0,0,0,0
+r5143,Beauty,val,0,0,0,1,0,0,0,1,0,0,0
+r5144,Beauty,val,0,1,1,0,0,0,0,0,0,0,0
+r5145,Beauty,val,0,1,1,0,0,0,0,0,0,0,0
+r5146,Beauty,val,0,1,1,0,0,0,0,1,0,0,0
+r5147,Beauty,train,1,0,0,0,0,0,1,0,0,0,0
+r5148,Beauty,train,0,0,0,0,0,0,0,0,0,1,0
+r5149,Beauty,train,1,0,0,0,0,0,0,1,0,0,0
+r5150,Beauty,train,0,1,0,0,0,0,0,0,0,0,0

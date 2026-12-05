@@ -20,6 +20,9 @@ data/processed/*
 # Model (terlalu besar untuk Git)
 models/*
 !models/.gitkeep
+# Model kecil untuk aplikasi Streamlit tetap di-commit
+!models/sentiment_tfidf.joblib
+!models/complaint_tagger.joblib
 
 # Dokumen kerja agen AI
 docs/superpowers/

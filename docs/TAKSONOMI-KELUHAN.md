@@ -4,6 +4,8 @@ Direvisi setelah membaca 100 ulasan negatif acak dari split train (`notebooks/01
 
 Kunci (kolom di `data/labels/to_label.csv`) harus sama dengan daftar `ASPECTS` di `src/label_sample.py`.
 
+**Siapa yang melabel:** atas keputusan Faiz (5 Des 2026), 520 label dibuat oleh AI (Devin) dengan panduan di bawah, lalu dicek oleh pelabel AI kedua yang tidak melihat label pertama (100 ulasan, `data/labels/check_labels.csv`). Versi 2 ini dipakai apa adanya tanpa revisi dari Faiz.
+
 | Kunci | Jenis keluhan | Definisi | Contoh |
 |---|---|---|---|
 | `damaged` | Rusak / tidak berfungsi | Barang rusak, pecah, penyok, cacat, atau tidak berfungsi saat diterima. Termasuk cacat pada barang itu sendiri (bagian putus atau tidak terpasang) | "tombol RT tidak berfungsi", "ujung hardcover pada penyok", "laptop nya ga mau nyala" |

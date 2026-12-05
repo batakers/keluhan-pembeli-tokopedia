@@ -19,7 +19,7 @@ Proyek portofolio Data Science kedua milik Faiz (mahasiswa S1 Informatika), sete
 
 ## Aturan data dan evaluasi (wajib)
 
-- **Label manual di `data/labels/` harus dibuat oleh Faiz sendiri.** Jangan pernah mengisi, menebak, atau membuat label itu dengan model atau AI. Label ini dipakai untuk mengukur ketepatan tagger keluhan; kalau labelnya dibuat model, pengukurannya tidak berarti. Claude Code boleh membuat alat bantu melabel dan menghitung hasilnya.
+- **Label keluhan di `data/labels/`:** awalnya harus dibuat Faiz sendiri. Pada 5 Des 2026 Faiz memutuskan label dibuat oleh AI (Devin) dan dicek oleh pelabel AI kedua yang tidak melihat label pertama. Akibatnya, angka ketepatan tagger berarti kecocokan dengan label AI, bukan dengan penilaian manusia. Ini **wajib** ditulis jujur di README; jangan pernah menyebut label ini "manual" atau "dibuat manusia". Label yang sudah ada jangan diubah diam-diam; perubahan dicatat.
 - **Fitur model sentimen hanya teks ulasan.** Jangan pakai `customer_rating` atau `emotion` sebagai fitur: di data ini rating hampir menentukan label sentimen (data leakage).
 - **Pembagian data sudah dikunci** di `data/splits/splits.csv` (per produk, berstrata emosi). Selalu baca lewat `src.split.load_splits()`. Jangan membuat ulang split.
 - Pilih model dan hyperparameter dengan split `val`. Split `test` hanya dipakai sekali di akhir untuk model final. Catat di README kalau aturan ini pernah dilanggar.
