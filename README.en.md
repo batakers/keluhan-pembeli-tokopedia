@@ -46,7 +46,7 @@ PRDECT-ID  ->  src/download.py  ->  src/data.py (rapikan, buang duplikat)  ->  s
 1. The simplest comparison model predicts the most frequent class (val macro F1 0.342).
 2. TF-IDF is tried with word and character features, each with Logistic Regression, Linear SVM, and Naive Bayes. Hyperparameters are chosen with per-product cross-validation on train.
 3. IndoBERT (`indobenchmark/indobert-base-p1`) is tried with three learning rates.
-4. The final model is chosen on val, using a rule written before the IndoBERT scores were seen. Test is scored **once**, only for the final model. All models are scored with `src/evaluate.py`: macro F1 and bootstrap confidence intervals.
+4. The final model is chosen on val, using a rule written before the IndoBERT scores were seen (but committed together with the results; see Limitations). Test is scored **once**, only for the final model. All models are scored with `src/evaluate.py`: macro F1 and bootstrap confidence intervals.
 
 **Complaint types**
 1. A **taxonomy of 11 complaint types** was drawn up after reading 100 negative reviews ([`docs/TAKSONOMI-KELUHAN.md`](docs/TAKSONOMI-KELUHAN.md)).
@@ -70,7 +70,7 @@ Macro F1 with 95% confidence intervals (bootstrap). Models are chosen on `val` (
 
 All configurations are in `reports/metrics.csv` and `reports/tfidf_comparison.csv`.
 
-- **The gap is meaningful.** IndoBERT − best TF-IDF on val = +0.019, with a paired bootstrap interval of 0.006–0.034, so it does not contain 0. The selection rule was written before the IndoBERT scores were seen (`docs/RENCANA.md`); the outcome is in `reports/final_selection.json`.
+- **The gap is meaningful.** IndoBERT − best TF-IDF on val = +0.019, with a paired bootstrap interval of 0.006–0.034, so it does not contain 0. The selection rule was written in `docs/RENCANA.md` before the IndoBERT scores were seen, but committed together with the results (see Limitations); the outcome is in `reports/final_selection.json`.
 - **Errors on val dropped from 18 to 8.** IndoBERT fixed 13 TF-IDF errors and made 3 new ones.
 - **Most remaining errors are due to ambiguous labels.** 6 of the 8 IndoBERT errors are mixed 3-star reviews with inconsistent labels. Examples: "Berfungsi tapi sayangnya penyok" ("It works but unfortunately it's dented") is labeled positive, yet "Pengiriman oke, jahitannya oke, cuma pas dapet yang kancingnya rusak" ("Shipping was fine, stitching was fine, it's just that the button I got was broken") is labeled negative. Error analysis: `notebooks/02_analisis_kesalahan.ipynb`.
 - **Val and test scores are almost the same** (0.985 vs 0.983), so choosing the model on val did not make the numbers too optimistic. That said, the selection slightly favors IndoBERT: its learning rate (3 values) and epoch were chosen directly on val.
@@ -90,12 +90,13 @@ IndoBERT is meaningfully more accurate, but far larger and slower. 34 ms per rev
 Implementation notes:
 - IndoBERT was trained on the laptop GPU (RTX 5070; torch 2.15.0+cu132, transformers 5.24.1), not on Kaggle as originally planned. The script is the same.
 - CPU latency in `reports/indobert_lr*_run.json` differs by 33–53 ms between runs because the laptop was busy. The figure in the table was re-measured three times while the laptop was idle (34.3–34.8 ms).
+- The training script automatically saves val and test predictions for every run. The test predictions of the lr 3e-5 and 5e-5 runs are stored in `reports/` too, but they were not scored: in `reports/metrics.csv` only the final run has a test row.
 
 ### 2. Complaint types
 
-**Label consistency.** The two labelers gave exactly the same set of complaint types on 89 of 100 reviews. Cohen's kappa per type is ≥ 0.85, except `incomplete` (0.71). `other` is too rare to measure. The remaining differences are in borderline cases, for example missing usage instructions: is it `incomplete` or `other`? Details: `reports/label_agreement.csv`.
+**Agreement between the AI labelers.** Both labelers are AI: the second one re-labeled 100 reviews without seeing the first labeler's labels. They gave exactly the same set of complaint types on 89 of 100 reviews. Cohen's kappa per type is ≥ 0.85, except `incomplete` (0.71). `other` is too rare to measure. The remaining differences are in borderline cases, for example missing usage instructions: is it `incomplete` or `other`? This only shows that two AIs are consistent with each other, not that the labels match human judgment. Details: `reports/label_agreement.csv`.
 
-**Tagger accuracy** on the test portion (156 reviews, 217 positive labels):
+**Tagger accuracy** on the test portion (156 reviews, 217 positive labels), measured against the AI labels:
 
 | Tagger | Micro precision | Micro recall | Micro F1 |
 |---|---|---|---|
@@ -153,6 +154,7 @@ The full shares per category are in `reports/complaint_shares.csv` and in the ap
 - **Complaint shares per category come from the tagger** (micro F1 0.68), which tends to understate.
   - The Wilson confidence intervals only cover sampling uncertainty (98–118 negative reviews per category), not tagger error.
 - **The tagger was chosen using the test portion** (two candidates), so the winner's score is slightly optimistic.
+- **The "rule first, scores later" order is not provable from the Git history.** The rules for choosing IndoBERT and for choosing the tagger were written before their scores were seen, but committed together with the results (`e45dec0`, `105bbda`). The Git history cannot prove that order.
 - **The sample is not random.** The number of reviews per category was set by the dataset authors, so the results are not the prevalence of complaints across all of Tokopedia.
 - **The app uses TF-IDF for sentiment**, not IndoBERT. The IndoBERT model is 498.5 MB, over GitHub's 100 MB per-file limit, so it cannot be part of the repo used by Streamlit Community Cloud.
 

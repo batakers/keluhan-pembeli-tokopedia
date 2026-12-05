@@ -46,7 +46,7 @@ PRDECT-ID  ->  src/download.py  ->  src/data.py (rapikan, buang duplikat)  ->  s
 1. Model pembanding paling sederhana menebak kelas terbanyak (macro F1 val 0,342).
 2. TF-IDF dicoba dengan fitur kata dan karakter, masing-masing dengan Logistic Regression, Linear SVM, dan Naive Bayes. Hyperparameter dipilih dengan cross-validation per produk di train.
 3. IndoBERT (`indobenchmark/indobert-base-p1`) dicoba dengan tiga learning rate.
-4. Model final dipilih dengan val, memakai aturan yang ditulis sebelum skor IndoBERT dilihat. Test dinilai **satu kali**, hanya untuk model final. Semua model dinilai dengan `src/evaluate.py`: macro F1 dan selang kepercayaan bootstrap.
+4. Model final dipilih dengan val, memakai aturan yang ditulis sebelum skor IndoBERT dilihat (tapi di-commit bersama hasilnya; lihat Keterbatasan). Test dinilai **satu kali**, hanya untuk model final. Semua model dinilai dengan `src/evaluate.py`: macro F1 dan selang kepercayaan bootstrap.
 
 **Jenis keluhan**
 1. **Taksonomi 11 jenis keluhan** disusun setelah membaca 100 ulasan negatif ([`docs/TAKSONOMI-KELUHAN.md`](docs/TAKSONOMI-KELUHAN.md)).
@@ -70,7 +70,7 @@ Macro F1 dengan selang kepercayaan 95% (bootstrap). Model dipilih dengan `val` (
 
 Semua konfigurasi ada di `reports/metrics.csv` dan `reports/tfidf_comparison.csv`.
 
-- **Selisihnya berarti.** IndoBERT − TF-IDF terbaik di val = +0,019, dengan selang bootstrap berpasangan 0,006–0,034, jadi tidak memuat 0. Aturan memilih ditulis sebelum skor IndoBERT dilihat (`docs/RENCANA.md`); hasilnya di `reports/final_selection.json`.
+- **Selisihnya berarti.** IndoBERT − TF-IDF terbaik di val = +0,019, dengan selang bootstrap berpasangan 0,006–0,034, jadi tidak memuat 0. Aturan memilih ditulis di `docs/RENCANA.md` sebelum skor IndoBERT dilihat, tapi di-commit bersama hasilnya (lihat Keterbatasan); hasilnya di `reports/final_selection.json`.
 - **Kesalahan di val turun dari 18 ke 8.** IndoBERT memperbaiki 13 kesalahan TF-IDF dan membuat 3 kesalahan baru.
 - **Sisa kesalahan kebanyakan karena labelnya ambigu.** 6 dari 8 kesalahan IndoBERT adalah ulasan campuran berbintang 3, dan labelnya tidak konsisten. Contoh: "Berfungsi tapi sayangnya penyok" berlabel positif, tapi "Pengiriman oke, jahitannya oke, cuma pas dapet yang kancingnya rusak" berlabel negatif. Analisis kesalahan: `notebooks/02_analisis_kesalahan.ipynb`.
 - **Skor val dan test hampir sama** (0,985 vs 0,983), jadi memilih model lewat val tidak membuat angkanya terlalu optimistis. Padahal pemilihan ini sedikit menguntungkan IndoBERT: learning rate (3 nilai) dan epoch-nya dipilih langsung di val.
@@ -90,12 +90,13 @@ IndoBERT lebih akurat secara berarti, tapi jauh lebih besar dan lambat. 34 ms pe
 Catatan pelaksanaan:
 - IndoBERT dilatih di GPU laptop (RTX 5070; torch 2.15.0+cu132, transformers 5.24.1), bukan di Kaggle seperti rencana awal. Skripnya sama.
 - Latensi CPU di `reports/indobert_lr*_run.json` berselisih 33–53 ms antar-run karena laptop sedang sibuk. Angka di tabel diukur ulang tiga kali saat laptop tidak sibuk (34,3–34,8 ms).
+- Skrip training otomatis menyimpan prediksi val dan test untuk setiap run. Prediksi test run lr 3e-5 dan 5e-5 ikut tersimpan di `reports/`, tapi tidak dinilai: di `reports/metrics.csv` hanya run final yang punya baris test.
 
 ### 2. Jenis keluhan
 
-**Konsistensi label.** Dua pelabel memberi set jenis keluhan yang persis sama pada 89 dari 100 ulasan. Cohen's kappa per jenis ≥ 0,85, kecuali `incomplete` (0,71). `other` terlalu jarang untuk diukur. Perbedaan yang tersisa ada di kasus perbatasan, misalnya petunjuk pemakaian yang tidak ada: apakah `incomplete` atau `other`? Detail: `reports/label_agreement.csv`.
+**Konsistensi antar-pelabel AI.** Kedua pelabel adalah AI: pelabel kedua melabel ulang 100 ulasan tanpa melihat label pertama. Keduanya memberi set jenis keluhan yang persis sama pada 89 dari 100 ulasan. Cohen's kappa per jenis ≥ 0,85, kecuali `incomplete` (0,71). `other` terlalu jarang untuk diukur. Perbedaan yang tersisa ada di kasus perbatasan, misalnya petunjuk pemakaian yang tidak ada: apakah `incomplete` atau `other`? Angka ini hanya menunjukkan dua AI konsisten satu sama lain, bukan bahwa labelnya sama dengan penilaian manusia. Detail: `reports/label_agreement.csv`.
 
-**Ketepatan tagger** di porsi test (156 ulasan, 217 label positif):
+**Ketepatan tagger** di porsi test (156 ulasan, 217 label positif), dibandingkan dengan label AI:
 
 | Tagger | Micro precision | Micro recall | Micro F1 |
 |---|---|---|---|
@@ -153,6 +154,7 @@ Porsi lengkap per kategori ada di `reports/complaint_shares.csv` dan di aplikasi
 - **Porsi keluhan per kategori berasal dari tagger** (micro F1 0,68), yang cenderung meremehkan.
   - Selang kepercayaan Wilson hanya mencakup ketidakpastian jumlah sampel (98–118 ulasan negatif per kategori), bukan kesalahan tagger.
 - **Pemilihan tagger memakai porsi test** (dua kandidat), jadi skor pemenangnya sedikit optimistis.
+- **Urutan "aturan dulu, baru skor" tidak terbukti di riwayat Git.** Aturan memilih IndoBERT dan aturan memilih tagger ditulis sebelum skornya dilihat, tetapi di-commit bersama hasilnya (`e45dec0`, `105bbda`). Riwayat Git tidak bisa membuktikan urutan itu.
 - **Sampel tidak acak.** Jumlah ulasan per kategori diatur penyusun dataset, jadi hasilnya bukan prevalensi keluhan di seluruh Tokopedia.
 - **Aplikasi memakai TF-IDF untuk sentimen**, bukan IndoBERT. Model IndoBERT 498,5 MB, melebihi batas 100 MB per file GitHub, sehingga tidak bisa ikut di repo yang dipakai Streamlit Community Cloud.
 
