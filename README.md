@@ -8,7 +8,7 @@ Proyek NLP pada 5.305 ulasan produk Tokopedia (dataset PRDECT-ID). Ada dua tujua
 - **Sentimen:** IndoBERT mencapai macro F1 **0,983** (0,975–0,991) di data test. Di val, IndoBERT unggul atas TF-IDF terbaik, dan selisihnya berarti: +0,019 (0,006–0,034). Konsekuensinya, model IndoBERT sekitar 700× lebih besar dan sekitar 65–85× lebih lambat di CPU.
 - **Jenis keluhan:** keluhan pembeli lebih banyak soal **barangnya** daripada soal layanan. Masalah barang muncul di 79% ulasan negatif berlabel, sedangkan masalah pengiriman, kemasan, atau penjual muncul di 35%.
 - **Polanya berbeda per kategori.** Di elektronik, keluhan utamanya barang rusak atau tidak berfungsi (48%). Di fashion, keluhannya salah kirim (25%), kualitas buruk (39%), dan barang tidak sesuai deskripsi (20%).
-- **Aplikasi:** `streamlit run app/streamlit_app.py`. Tautan publik ditambahkan setelah deploy.
+- **Aplikasi:** https://keluhan-pembeli-tokopedia.streamlit.app (atau jalankan lokal: `streamlit run app/streamlit_app.py`).
 
 ## Masalah
 
@@ -85,7 +85,7 @@ Semua konfigurasi ada di `reports/metrics.csv` dan `reports/tfidf_comparison.csv
 | Lama latih | 0,7 detik di CPU laptop | 93 detik per run di GPU RTX 5070 Laptop (3 run) |
 | Prediksi per ulasan (CPU laptop, satu per satu) | sekitar 0,4–0,5 ms | sekitar 34 ms (sekitar 65–85×) |
 
-IndoBERT lebih akurat secara berarti, tapi jauh lebih besar dan lambat. 34 ms per ulasan masih terasa instan untuk satu pengguna aplikasi. Yang lebih berat adalah ukuran model ditambah PyTorch saat deploy; ini diputuskan di Minggu 4.
+IndoBERT lebih akurat secara berarti, tapi jauh lebih besar dan lambat. 34 ms per ulasan masih terasa instan untuk satu pengguna aplikasi. Yang lebih berat adalah ukuran model ditambah PyTorch saat deploy, sehingga aplikasi publik memakai TF-IDF (lihat Keterbatasan).
 
 Catatan pelaksanaan:
 - IndoBERT dilatih di GPU laptop (RTX 5070; torch 2.15.0+cu132, transformers 5.24.1), bukan di Kaggle seperti rencana awal. Skripnya sama.

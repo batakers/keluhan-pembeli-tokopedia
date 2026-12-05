@@ -8,7 +8,7 @@ An NLP project on 5,305 Tokopedia product reviews (the PRDECT-ID dataset). It ha
 - **Sentiment:** IndoBERT reaches a macro F1 of **0.983** (0.975–0.991) on the test data. On val, IndoBERT beats the best TF-IDF model, and the gap is meaningful: +0.019 (0.006–0.034). The trade-off is that the IndoBERT model is about 700× larger and about 65–85× slower on CPU.
 - **Complaint types:** buyer complaints are more about **the product itself** than about service. Product problems appear in 79% of labeled negative reviews, while shipping, packaging, or seller problems appear in 35%.
 - **The pattern differs by category.** In electronics, the main complaint is that the item is broken or not working (48%). In fashion, the complaints are wrong item sent (25%), poor quality (39%), and item not as described (20%).
-- **App:** `streamlit run app/streamlit_app.py`. The public link will be added after deployment.
+- **App:** https://keluhan-pembeli-tokopedia.streamlit.app (or run it locally: `streamlit run app/streamlit_app.py`).
 
 ## Problem
 
@@ -85,7 +85,7 @@ All configurations are in `reports/metrics.csv` and `reports/tfidf_comparison.cs
 | Training time | 0.7 seconds on laptop CPU | 93 seconds per run on an RTX 5070 Laptop GPU (3 runs) |
 | Prediction per review (laptop CPU, one at a time) | about 0.4–0.5 ms | about 34 ms (about 65–85×) |
 
-IndoBERT is meaningfully more accurate, but far larger and slower. 34 ms per review still feels instant for a single app user. The heavier part is the model size plus PyTorch at deploy time; this is decided in Week 4.
+IndoBERT is meaningfully more accurate, but far larger and slower. 34 ms per review still feels instant for a single app user. The heavier part is the model size plus PyTorch at deploy time, so the public app uses TF-IDF (see Limitations).
 
 Implementation notes:
 - IndoBERT was trained on the laptop GPU (RTX 5070; torch 2.15.0+cu132, transformers 5.24.1), not on Kaggle as originally planned. The script is the same.

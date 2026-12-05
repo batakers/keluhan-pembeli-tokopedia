@@ -69,9 +69,9 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
 - [x] Aplikasi Streamlit (`app/streamlit_app.py`): halaman keluhan per kategori, coba ulasan, tentang model
 - [x] Cek apakah model final muat di Streamlit Community Cloud. Kalau IndoBERT terlalu berat, aplikasi memakai model TF-IDF dan README menjelaskan alasannya
   - Aplikasi memakai TF-IDF: model IndoBERT 498,5 MB melebihi batas 100 MB per file GitHub
-- [ ] Deploy ke Streamlit Community Cloud dari repo GitHub
+- [x] Deploy ke Streamlit Community Cloud dari repo GitHub (6 Des 2026, Python 3.12): https://keluhan-pembeli-tokopedia.streamlit.app
 - [x] Tulis ulang `README.md`: masalah → data dan keterbatasannya → pendekatan → hasil → keterbatasan → tautan aplikasi. Tambah `README.en.md`
-  - Tautan aplikasi ditambahkan setelah deploy
+  - Tautan aplikasi sudah ditambahkan di bagian ringkasan README
 - [ ] Tambahkan ke portofolio
 
 **Selesai kalau:** aplikasi bisa dibuka lewat tautan publik, dan README menjawab ketiga pertanyaan di bagian "Masalah".
