@@ -1,0 +1,15 @@
+{
+  "rule": "IndoBERT final hanya kalau batas bawah selang bootstrap berpasangan (IndoBERT - TF-IDF) di val > 0",
+  "indobert_val_macro_f1": {
+    "indobert_lr2e5": 0.9849,
+    "indobert_lr3e5": 0.983,
+    "indobert_lr5e5": 0.9811
+  },
+  "best_indobert": "indobert_lr2e5",
+  "tfidf_model": "tfidf_char_logreg_slang",
+  "tfidf_val_macro_f1": 0.966,
+  "indobert_minus_tfidf": 0.0189,
+  "diff_ci_low": 0.0057,
+  "diff_ci_high": 0.0341,
+  "final_model": "indobert_lr2e5"
+}

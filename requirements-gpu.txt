@@ -1,4 +1,7 @@
-# Tambahan untuk fine-tuning IndoBERT di Kaggle Notebooks / Google Colab.
-# PyTorch biasanya sudah terpasang di sana; jangan install ulang kecuali diperlukan.
+# Tambahan untuk fine-tuning IndoBERT di GPU.
+# Kaggle/Colab: PyTorch sudah terpasang di sana; jangan install ulang kecuali diperlukan.
+# GPU laptop (dipakai untuk hasil di README, RTX 5070): environment terpisah dari .venv, dengan
+#   pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cu132
+#   pip install -r requirements.txt -r requirements-gpu.txt
 transformers==5.24.1
 accelerate==1.16.0

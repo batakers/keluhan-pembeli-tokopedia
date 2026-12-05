@@ -31,7 +31,7 @@ Proyek portofolio Data Science kedua milik Faiz (mahasiswa S1 Informatika), sete
 - Nama kolom, fungsi, dan variabel dalam **bahasa Inggris** (`snake_case`). Komentar dan docstring boleh Bahasa Indonesia.
 - Logika yang dipakai ulang dipindah dari notebook ke `src/`. Notebook hanya untuk eksplorasi.
 - Jalankan script sebagai modul dari root proyek: `python -m src.data`, dan seterusnya.
-- Training IndoBERT dijalankan di Kaggle Notebooks atau Google Colab (GPU gratis), bukan di laptop. Di laptop cukup model TF-IDF.
+- Training IndoBERT butuh GPU: di GPU laptop (RTX 5070, environment terpisah dengan torch versi CUDA; lihat `requirements-gpu.txt`) atau Kaggle/Colab. Jangan di CPU. Model TF-IDF dan aplikasi cukup di `.venv` biasa.
 
 ## Lingkungan
 

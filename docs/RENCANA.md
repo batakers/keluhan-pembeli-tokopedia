@@ -31,10 +31,17 @@ Pelajaran dari proyek harga pangan: proyek itu selesai dalam dua hari, tapi bagi
   - Catatan jujur: grid C Logistic Regression diperluas dari maks. 30 ke 300 setelah run pertama, karena C terpilih (lewat CV di train) berada di ujung grid
 - [x] Analisis kesalahan: baca 30 ulasan yang salah ditebak model terbaik. Ada pola? (sarkasme, negasi "tidak buruk", ulasan campuran)
   - `notebooks/02_analisis_kesalahan.ipynb`. Di val hanya ada 18 kesalahan, jadi ditambah 12 dari prediksi out-of-fold di train. Pola utama: ulasan campuran di bintang 3–4 dan negasi. Sarkasme tidak ditemukan
-- [ ] IndoBERT di Kaggle/Colab (`src/train_indobert.py`, `requirements-gpu.txt`). Catat lama training dan waktu prediksi per ulasan di CPU
-  - Skrip siap dan lulus uji cepat (`--smoke`) di laptop. **Faiz menjalankan di Kaggle** (langkah di docstring skrip), lalu `python -m src.score_predictions reports/predictions_indobert_val.csv --model indobert`
-- [ ] Pilih model final memakai val, **baru** evaluasi sekali di test. Simpan semua angka ke `reports/metrics.csv`
-- [ ] Tulis perbandingannya, termasuk biaya (ukuran model, waktu prediksi), bukan hanya skor
+- [x] IndoBERT di Kaggle/Colab (`src/train_indobert.py`, `requirements-gpu.txt`). Catat lama training dan waktu prediksi per ulasan di CPU
+  - Dilatih di GPU laptop (RTX 5070, disetujui Faiz), bukan Kaggle; skripnya sama. Sekitar 93 detik per run, model 498,5 MB, sekitar 34 ms per ulasan di CPU laptop. Detail: `reports/indobert_lr*_run.json`, `reports/model_costs.csv`
+- [x] Pilih model final memakai val, **baru** evaluasi sekali di test. Simpan semua angka ke `reports/metrics.csv`
+  - Aturan memilih, ditulis **sebelum** melihat skor IndoBERT:
+    1. IndoBERT dicoba dengan learning rate 2e-5, 3e-5, dan 5e-5 (resep standar BERT); pengaturan lain tetap (4 epoch, batch 16, panjang maks. 128 token). Run terbaik dipilih dengan macro F1 val. Ini sedikit menguntungkan IndoBERT, karena lr dan epoch-nya dipilih langsung di val, sedangkan hyperparameter TF-IDF dipilih dengan CV di train
+    2. Run IndoBERT terbaik dibandingkan dengan `tfidf_char_logreg_slang` memakai bootstrap berpasangan di val (selisih IndoBERT − TF-IDF)
+    3. IndoBERT jadi model final hanya kalau batas bawah selang selisihnya > 0. Kalau tidak, TF-IDF yang dipilih, karena jauh lebih kecil dan cepat
+    4. Hanya model final yang dinilai di test, satu kali
+  - Hasil (`python -m src.select_final` → `reports/final_selection.json`): IndoBERT lr 2e-5 terbaik di val, 0,985 vs TF-IDF 0,966. Selisih +0,019 (0,006–0,034), jadi **IndoBERT model final**. Test, dinilai sekali: **0,983 (0,975–0,991)**
+- [x] Tulis perbandingannya, termasuk biaya (ukuran model, waktu prediksi), bukan hanya skor
+  - README, bagian Hasil
 
 **Selesai kalau:** ada tabel perbandingan model dengan selang kepercayaan, dan jelas apakah selisihnya berarti.
 

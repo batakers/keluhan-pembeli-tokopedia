@@ -1,4 +1,8 @@
 task,model,split,n,accuracy,macro_f1,macro_f1_ci_low,macro_f1_ci_high
+sentiment,indobert_lr2e5,test,1061,0.983,0.983,0.9753,0.9905
+sentiment,indobert_lr2e5,val,530,0.9849,0.9849,0.9736,0.9943
+sentiment,indobert_lr3e5,val,530,0.983,0.983,0.9716,0.9925
+sentiment,indobert_lr5e5,val,530,0.9811,0.9811,0.9697,0.9924
 sentiment,tfidf_char_logreg_slang,val,530,0.966,0.966,0.9508,0.981
 sentiment,tfidf_char_logreg_raw,val,530,0.9642,0.9641,0.9471,0.9791
 sentiment,tfidf_char_logreg,val,530,0.9623,0.9622,0.945,0.9773

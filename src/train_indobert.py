@@ -1,5 +1,6 @@
-"""Fine-tuning IndoBERT untuk klasifikasi sentimen. Dijalankan di GPU gratis (Kaggle Notebooks
-atau Google Colab), BUKAN di laptop: di CPU prosesnya bisa memakan waktu berjam-jam.
+"""Fine-tuning IndoBERT untuk klasifikasi sentimen. Butuh GPU: GPU laptop (hasil di README memakai
+RTX 5070, lihat requirements-gpu.txt) atau GPU gratis Kaggle/Colab. Jangan di CPU: prosesnya bisa
+memakan waktu berjam-jam.
 
 Yang dilakukan skrip ini:
 1. Memuat data lewat load_splits() (split dikunci di data/splits/splits.csv, dibawa oleh repo).
